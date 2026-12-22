@@ -1,0 +1,612 @@
+{
+  "metadata": {
+    "title": "Català–中文词库",
+    "dialect": "Català central",
+    "version": "0.2.0",
+    "note": "第一批人工整理的入门词条；释义仍需逐步扩充例句与语境。"
+  },
+  "entries": [
+    {
+      "lemma": "aigua",
+      "pos": "名词 · 阴性",
+      "meaning": "水",
+      "plural": "aigües",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "casa",
+      "pos": "名词 · 阴性",
+      "meaning": "房子；家",
+      "plural": "cases",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "carrer",
+      "pos": "名词 · 阳性",
+      "meaning": "街道；街",
+      "plural": "carrers",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "ciutat",
+      "pos": "名词 · 阴性",
+      "meaning": "城市",
+      "plural": "ciutats",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "poble",
+      "pos": "名词 · 阳性",
+      "meaning": "村庄；城镇",
+      "plural": "pobles",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "pa",
+      "pos": "名词 · 阳性",
+      "meaning": "面包",
+      "plural": "pans",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "llet",
+      "pos": "名词 · 阴性",
+      "meaning": "牛奶",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "formatge",
+      "pos": "名词 · 阳性",
+      "meaning": "奶酪",
+      "plural": "formatges",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "peix",
+      "pos": "名词 · 阳性",
+      "meaning": "鱼；鱼肉",
+      "plural": "peixos",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "pollastre",
+      "pos": "名词 · 阳性",
+      "meaning": "鸡；鸡肉",
+      "plural": "pollastres",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "tomàquet",
+      "pos": "名词 · 阳性",
+      "meaning": "番茄",
+      "plural": "tomàquets",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "poma",
+      "pos": "名词 · 阴性",
+      "meaning": "苹果",
+      "plural": "pomes",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "mercat",
+      "pos": "名词 · 阳性",
+      "meaning": "市场",
+      "plural": "mercats",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "botiga",
+      "pos": "名词 · 阴性",
+      "meaning": "商店",
+      "plural": "botigues",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "preu",
+      "pos": "名词 · 阳性",
+      "meaning": "价格",
+      "plural": "preus",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "diners",
+      "pos": "名词 · 阳性复数",
+      "meaning": "钱",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "temps",
+      "pos": "名词 · 阳性",
+      "meaning": "时间；天气",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "dia",
+      "pos": "名词 · 阳性",
+      "meaning": "天；日子",
+      "plural": "dies",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "setmana",
+      "pos": "名词 · 阴性",
+      "meaning": "星期；周",
+      "plural": "setmanes",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "any",
+      "pos": "名词 · 阳性",
+      "meaning": "年",
+      "plural": "anys",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "matí",
+      "pos": "名词 · 阳性",
+      "meaning": "早晨",
+      "plural": "matins",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "tarda",
+      "pos": "名词 · 阴性",
+      "meaning": "下午；傍晚",
+      "plural": "tardes",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "nit",
+      "pos": "名词 · 阴性",
+      "meaning": "夜晚",
+      "plural": "nits",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "família",
+      "pos": "名词 · 阴性",
+      "meaning": "家庭；家人",
+      "plural": "famílies",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "amic",
+      "pos": "名词 · 阳性",
+      "meaning": "朋友（男性）",
+      "plural": "amics",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "amiga",
+      "pos": "名词 · 阴性",
+      "meaning": "朋友（女性）",
+      "plural": "amigues",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "feina",
+      "pos": "名词 · 阴性",
+      "meaning": "工作；活儿",
+      "plural": "feines",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "llibre",
+      "pos": "名词 · 阳性",
+      "meaning": "书",
+      "plural": "llibres",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "música",
+      "pos": "名词 · 阴性",
+      "meaning": "音乐",
+      "plural": "músiques",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "concert",
+      "pos": "名词 · 阳性",
+      "meaning": "音乐会",
+      "plural": "concerts",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "menjar",
+      "pos": "动词／名词",
+      "meaning": "吃；食物",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "beure",
+      "pos": "动词",
+      "meaning": "喝",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "comprar",
+      "pos": "动词",
+      "meaning": "买；购买",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "vendre",
+      "pos": "动词",
+      "meaning": "卖；出售",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "obrir",
+      "pos": "动词",
+      "meaning": "打开；开门",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "tancar",
+      "pos": "动词",
+      "meaning": "关闭；关门",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "arribar",
+      "pos": "动词",
+      "meaning": "到达",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "sortir",
+      "pos": "动词",
+      "meaning": "出去；离开",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "entrar",
+      "pos": "动词",
+      "meaning": "进入",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "viure",
+      "pos": "动词",
+      "meaning": "生活；居住",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "treballar",
+      "pos": "动词",
+      "meaning": "工作",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "estudiar",
+      "pos": "动词",
+      "meaning": "学习；研究",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "llegir",
+      "pos": "动词",
+      "meaning": "阅读",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "escriure",
+      "pos": "动词",
+      "meaning": "写",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "escoltar",
+      "pos": "动词",
+      "meaning": "听；倾听",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "mirar",
+      "pos": "动词",
+      "meaning": "看；观看",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "necessitar",
+      "pos": "动词",
+      "meaning": "需要",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "voler",
+      "pos": "动词",
+      "meaning": "想要；愿意",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "poder",
+      "pos": "动词",
+      "meaning": "能够；可以",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "saber",
+      "pos": "动词",
+      "meaning": "知道；懂得",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "bo",
+      "pos": "形容词",
+      "meaning": "好的；美味的（阳性）",
+      "plural": "bons",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "bona",
+      "pos": "形容词",
+      "meaning": "好的；美味的（阴性）",
+      "plural": "bones",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "gran",
+      "pos": "形容词",
+      "meaning": "大的；年长的",
+      "plural": "grans",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "petit",
+      "pos": "形容词",
+      "meaning": "小的（阳性）",
+      "plural": "petits",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "petita",
+      "pos": "形容词",
+      "meaning": "小的（阴性）",
+      "plural": "petites",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "nou",
+      "pos": "形容词",
+      "meaning": "新的（阳性）",
+      "plural": "nous",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "nova",
+      "pos": "形容词",
+      "meaning": "新的（阴性）",
+      "plural": "noves",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "vell",
+      "pos": "形容词",
+      "meaning": "旧的；年老的（阳性）",
+      "plural": "vells",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "vella",
+      "pos": "形容词",
+      "meaning": "旧的；年老的（阴性）",
+      "plural": "velles",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "fàcil",
+      "pos": "形容词",
+      "meaning": "容易的",
+      "plural": "fàcils",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "difícil",
+      "pos": "形容词",
+      "meaning": "困难的",
+      "plural": "difícils",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "important",
+      "pos": "形容词",
+      "meaning": "重要的",
+      "plural": "importants",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "bonic",
+      "pos": "形容词",
+      "meaning": "漂亮的（阳性）",
+      "plural": "bonics",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "bonica",
+      "pos": "形容词",
+      "meaning": "漂亮的（阴性）",
+      "plural": "boniques",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "ràpid",
+      "pos": "形容词",
+      "meaning": "快的（阳性）",
+      "plural": "ràpids",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "ràpida",
+      "pos": "形容词",
+      "meaning": "快的（阴性）",
+      "plural": "ràpides",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "avui",
+      "pos": "副词",
+      "meaning": "今天",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "ahir",
+      "pos": "副词",
+      "meaning": "昨天",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "demà",
+      "pos": "副词",
+      "meaning": "明天",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "ara",
+      "pos": "副词",
+      "meaning": "现在",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "sempre",
+      "pos": "副词",
+      "meaning": "总是；一直",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "mai",
+      "pos": "副词",
+      "meaning": "从不；从来没有",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "també",
+      "pos": "副词",
+      "meaning": "也",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "només",
+      "pos": "副词",
+      "meaning": "仅仅；只",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "molt",
+      "pos": "副词／形容词",
+      "meaning": "很；非常；多",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "poc",
+      "pos": "副词／形容词",
+      "meaning": "少；不多",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "aquí",
+      "pos": "副词",
+      "meaning": "这里",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "allà",
+      "pos": "副词",
+      "meaning": "那里",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "però",
+      "pos": "连词",
+      "meaning": "但是；然而",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "perquè",
+      "pos": "连词",
+      "meaning": "因为；为了",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "amb",
+      "pos": "介词",
+      "meaning": "和；用；带着",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "sense",
+      "pos": "介词",
+      "meaning": "没有；不带",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "entre",
+      "pos": "介词",
+      "meaning": "在……之间",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "sobre",
+      "pos": "介词／副词",
+      "meaning": "关于；在……上面",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "després",
+      "pos": "副词",
+      "meaning": "之后；后来",
+      "plural": "—",
+      "dialect": "Català central"
+    },
+    {
+      "lemma": "abans",
+      "pos": "副词",
+      "meaning": "之前",
+      "plural": "—",
+      "dialect": "Català central"
+    }
+  ]
+}

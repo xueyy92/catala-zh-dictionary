@@ -1,9 +1,9 @@
 {
   "name": "Català 中文私人词典",
-  "short_name": "Català中文",
+  "short_name": "加泰语词典",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f7f8f6",
-  "theme_color": "#f7f8f6",
+  "theme_color": "#246b59",
   "icons": []
 }

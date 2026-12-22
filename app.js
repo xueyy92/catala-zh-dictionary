@@ -1,15 +1,61 @@
-const words=[
-{lemma:"parlar",pos:"动词",meaning:"说；讲话",tag:"第一变位 · 规则动词",examples:[["Parlo català cada dia.","我每天说加泰语。"]],tenses:{"直陈式现在时 · Present d'indicatiu":[["jo","parlo"],["tu","parles"],["ell/ella","parla"],["nosaltres","parlem"],["vosaltres","parleu"],["ells/elles","parlen"]]},forms:{parlo:["直陈式现在时","jo"],parles:["直陈式现在时","tu"],parla:["直陈式现在时","ell/ella"],parlem:["直陈式现在时","nosaltres"],parleu:["直陈式现在时","vosaltres"],parlen:["直陈式现在时","ells/elles"]}},
-{lemma:"tenir",pos:"动词",meaning:"有；拥有",tag:"不规则动词",examples:[["Tinc una pregunta.","我有一个问题。"]],tenses:{"直陈式现在时 · Present d'indicatiu":[["jo","tinc"],["tu","tens"],["ell/ella","té"],["nosaltres","tenim"],["vosaltres","teniu"],["ells/elles","tenen"]],"直陈式未完成过去时 · Imperfet":[["jo","tenia"],["tu","tenies"],["ell/ella","tenia"],["nosaltres","teníem"],["vosaltres","teníeu"],["ells/elles","tenien"]],"直陈式将来时 · Futur":[["jo","tindré"],["tu","tindràs"],["ell/ella","tindrà"],["nosaltres","tindrem"],["vosaltres","tindreu"],["ells/elles","tindran"]]},forms:{tinc:["直陈式现在时","jo"],tens:["直陈式现在时","tu"],té:["直陈式现在时","ell/ella"],tenim:["直陈式现在时","nosaltres"],teniu:["直陈式现在时","vosaltres"],tenen:["直陈式现在时","ells/elles"]}},
-{lemma:"anar",pos:"动词",meaning:"去；前往",tag:"不规则动词",examples:[["Vaig a Barcelona.","我去巴塞罗那。"]],tenses:{"直陈式现在时 · Present d'indicatiu":[["jo","vaig"],["tu","vas"],["ell/ella","va"],["nosaltres","anem"],["vosaltres","aneu"],["ells/elles","van"]]},forms:{vaig:["直陈式现在时","jo"],vas:["直陈式现在时","tu"],va:["直陈式现在时","ell/ella"],anem:["直陈式现在时","nosaltres"],aneu:["直陈式现在时","vosaltres"],van:["直陈式现在时","ells/elles"]}}
-];
-const $=id=>document.getElementById(id), norm=s=>(s||"").trim().toLocaleLowerCase("ca");
-function find(q){let n=norm(q);for(let w of words){if(norm(w.lemma)===n)return {w};for(let f of Object.keys(w.forms||{}))if(norm(f)===n)return {w,f,info:w.forms[f]};}return null}
+let dictionary=[], verbs=[];
+const $=id=>document.getElementById(id);
+const norm=s=>(s||"").trim().toLocaleLowerCase("ca").normalize("NFC");
+async function init(){
+ try{
+  const [d,v]=await Promise.all([fetch("./dictionary.json").then(r=>r.json()),fetch("./verbs.json").then(r=>r.json())]);
+  dictionary=d.entries||[]; verbs=v.verbs||[];
+  $("msg").textContent=`已载入 ${dictionary.length} 个词条；动词库 ${verbs.length} 个。`;
+ }catch(e){$("msg").textContent="词库载入失败，请刷新页面。"}
+}
+function formsFor(v){
+ const m=new Map();
+ for(const [mood,ts] of Object.entries(v.tenses||{}))
+  for(const [tense,rows] of Object.entries(ts))
+   for(const [person,form] of rows){const k=norm(form);if(k&&!m.has(k))m.set(k,{mood,tense,person});}
+ return m;
+}
+function find(q){
+ const n=norm(q);
+ let v=verbs.find(x=>norm(x.lemma)===n);
+ if(v)return {type:"verb",item:v};
+ for(const x of verbs){const m=formsFor(x);if(m.has(n))return {type:"verb",item:x,form:n,info:m.get(n)};}
+ const d=dictionary.find(x=>norm(x.lemma)===n);
+ if(d)return {type:"word",item:d};
+ return null;
+}
 function list(k){try{return JSON.parse(localStorage.getItem(k)||"[]")}catch(e){return []}}
-function save(k,v){let a=list(k).filter(x=>x!==v);a.unshift(v);localStorage.setItem(k,JSON.stringify(a.slice(0,100)))}
-function search(q){let found=find(q);$("saved").hidden=true;if(!found){$("result").hidden=true;$("msg").textContent="暂未收录这个词。当前为界面原型，词库会逐步扩充。";return}let w=found.w;$("msg").textContent="";let h=`<div class="card"><div class="top"><div class="lemma">${w.lemma}</div><span class="tag">${w.pos}</span></div><div class="muted">${w.tag}</div><div class="meaning">${w.meaning}</div>${found.f?`<div class="muted">查询形式：<b>${found.f}</b> · ${found.info[0]} · ${found.info[1]}</div>`:""}<button class="action" id="fav">☆ 收藏词条</button>`;
-if(w.examples?.length){h+='<div class="section">例句</div>';for(let x of w.examples)h+=`<div class="example">${x[0]}<div class="muted">${x[1]}</div></div>`}
-for(let [t,forms] of Object.entries(w.tenses||{})){h+=`<div class="tense"><strong>${t}</strong>`;for(let [p,v] of forms)h+=`<div class="person"><span class="muted">${p}</span><b>${v}</b></div>`;h+="</div>"}h+="</div>";$("result").innerHTML=h;$("result").hidden=false;$("fav").onclick=()=>save("favorites",w.lemma);save("history",q)}
-$("go").onclick=()=>search($("q").value);$("q").addEventListener("keydown",e=>{if(e.key==="Enter")search($("q").value)});
-document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));$("result").hidden=true;if(b.dataset.tab==="dict"){$("saved").hidden=true;$("msg").textContent="输入加泰语单词开始查询。";return}let a=list(b.dataset.tab);$("msg").textContent="";$("saved").hidden=false;$("saved").innerHTML=a.length?a.map(x=>`<div class="saveditem"><b>${x}</b><button class="action" data-q="${x}">查询</button></div>`).join(""):"<p class='muted'>暂无记录。</p>";document.querySelectorAll("[data-q]").forEach(x=>x.onclick=()=>{$("q").value=x.dataset.q;document.querySelector('[data-tab=dict]').click();search(x.dataset.q)})});
+function save(k,v){const a=list(k).filter(x=>x!==v);a.unshift(v);localStorage.setItem(k,JSON.stringify(a.slice(0,100)))}
+function render(q){
+ const f=find(q);$("saved").hidden=true;
+ if(!f){$("result").hidden=true;$("msg").textContent="暂未收录这个词。词库会持续扩充；目前不会猜测未收录的动词变位。";return;}
+ const w=f.item;let h=`<div class="card"><div class="top"><div class="lemma">${w.lemma}</div><span class="tag">${f.type==="verb"?"动词":w.pos}</span></div>`;
+ h+=`<div class="muted">${w.class||w.dialect||"Català central"}</div><div class="meaning">${w.meaning}</div>`;
+ if(w.plural&&w.plural!=="—")h+=`<div class="muted">复数：${w.plural}</div>`;
+ if(f.info)h+=`<div class="lookup">查询形式：<b>${f.form}</b><br>${f.info.mood} · ${f.info.tense} · ${f.info.person}</div>`;
+ h+=`<button class="action" id="fav">☆ 收藏词条</button>`;
+ if(w.tenses){
+  for(const [mood,ts] of Object.entries(w.tenses)){
+   h+=`<div class="section">${mood}</div>`;
+   for(const [tense,rows] of Object.entries(ts)){
+    h+=`<details class="tense" open><summary>${tense}</summary>`;
+    for(const [p,form] of rows)h+=`<div class="person"><span class="muted">${p||"形式"}</span><b>${form}</b></div>`;
+    h+="</details>";
+   }
+  }
+ }
+ h+="</div>";$("result").innerHTML=h;$("result").hidden=false;$("msg").textContent="";
+ $("fav").onclick=()=>save("favorites",w.lemma);save("history",q);
+}
+$("go").onclick=()=>render($("q").value);
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter")render($("q").value)});
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));
+ $("result").hidden=true;
+ if(b.dataset.tab==="dict"){$("saved").hidden=true;$("msg").textContent="输入加泰语单词开始查询。";return;}
+ const a=list(b.dataset.tab);$("msg").textContent="";$("saved").hidden=false;
+ $("saved").innerHTML=a.length?a.map(x=>`<div class="saveditem"><b>${x}</b><button class="action" data-q="${x}">查询</button></div>`).join(""):"<p class='muted'>暂无记录。</p>";
+ document.querySelectorAll("[data-q]").forEach(x=>x.onclick=()=>{$("q").value=x.dataset.q;document.querySelector('[data-tab=dict]').click();render(x.dataset.q)});
+});
+init();
 if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));

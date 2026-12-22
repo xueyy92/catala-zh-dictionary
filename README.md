@@ -1,19 +1,10 @@
-# Català 中文私人网页版词典
+# Català–中文私人词典升级版
 
-这是一个可部署到 GitHub Pages 的免费网页原型，适配 Mac 与 iPhone。
+- 标准：Català central
+- 独立数据文件：`dictionary.json`（当前首批整理词汇）与 `verbs.json`
+- `parlar` 提供直陈式、虚拟式、命令式、非限定形式示范。
+- 目前词条是首批基础词汇，不是完整词典；词义、搭配、例句和其他动词变位会继续校订补充。
+- 收藏与历史保存在当前浏览器的 localStorage，不会自动跨设备同步。
 
-## 预览
-解压后直接双击 index.html 可查看基本界面。示例查询：parlar、parlo、tenir、tinc、anar、vaig。
-
-## 发布到 GitHub Pages
-1. 登录 GitHub 并新建一个 Public repository（公开仓库）。
-2. 上传本文件夹内的所有文件到仓库根目录。
-3. 打开仓库 Settings → Pages。
-4. 在 Build and deployment 中选择 Deploy from a branch；Branch 选 main，目录选 /(root)，保存。
-5. 等待 GitHub Pages 发布，页面会提供网址。
-
-## iPhone 添加到主屏幕
-用 Safari 打开发布网址 → 分享 → 添加到主屏幕。
-
-## 重要限制
-这是界面原型，不是 20,000–50,000 词完整词典。收藏与历史仅保存在当前浏览器设备，不会自动跨 Mac/iPhone 同步。要同步需要另行接入免费额度内的云端服务。正式词库需使用授权数据源，并校对中文释义、词性、变位与例句。
+## 发布
+将本文件夹内所有文件上传到 GitHub 仓库根目录，覆盖同名文件并新增 `dictionary.json`、`verbs.json`。GitHub Pages 会自动重新部署。若页面仍显示旧内容，可强制刷新或清除网站缓存。
