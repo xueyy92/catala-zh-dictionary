@@ -2,610 +2,1282 @@
   "metadata": {
     "title": "Català–中文词库",
     "dialect": "Català central",
-    "version": "0.2.0",
-    "note": "第一批人工整理的入门词条；释义仍需逐步扩充例句与语境。"
+    "version": "0.3.0",
+    "note": "由原 v0.2 首批词条升级。核心词条增加分义、例句和搭配；其余词条保留原释义，后续逐步补充。"
   },
   "entries": [
     {
       "lemma": "aigua",
       "pos": "名词 · 阴性",
-      "meaning": "水",
       "plural": "aigües",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "水",
+          "examples": [
+            {
+              "ca": "Beu un got d'aigua.",
+              "zh": "喝一杯水。"
+            },
+            {
+              "ca": "L'aigua és freda.",
+              "zh": "水是凉的。"
+            }
+          ],
+          "collocations": [
+            "ampolla d'aigua",
+            "got d'aigua",
+            "aigua amb gas"
+          ]
+        }
+      ]
     },
     {
       "lemma": "casa",
       "pos": "名词 · 阴性",
-      "meaning": "房子；家",
       "plural": "cases",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "房子；住宅",
+          "examples": [
+            {
+              "ca": "La casa té tres habitacions.",
+              "zh": "这栋房子有三个房间。"
+            }
+          ],
+          "collocations": [
+            "casa adossada",
+            "casa de lloguer"
+          ]
+        },
+        {
+          "zh": "家；家里",
+          "examples": [
+            {
+              "ca": "Avui em quedo a casa.",
+              "zh": "我今天待在家里。"
+            }
+          ],
+          "collocations": [
+            "ser a casa",
+            "tornar a casa"
+          ]
+        }
+      ]
     },
     {
       "lemma": "carrer",
       "pos": "名词 · 阳性",
-      "meaning": "街道；街",
       "plural": "carrers",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "街道；街",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "ciutat",
       "pos": "名词 · 阴性",
-      "meaning": "城市",
       "plural": "ciutats",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "城市",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "poble",
       "pos": "名词 · 阳性",
-      "meaning": "村庄；城镇",
       "plural": "pobles",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "村庄；城镇",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "pa",
       "pos": "名词 · 阳性",
-      "meaning": "面包",
       "plural": "pans",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "面包",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "llet",
       "pos": "名词 · 阴性",
-      "meaning": "牛奶",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "牛奶",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "formatge",
       "pos": "名词 · 阳性",
-      "meaning": "奶酪",
       "plural": "formatges",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "奶酪",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "peix",
       "pos": "名词 · 阳性",
-      "meaning": "鱼；鱼肉",
       "plural": "peixos",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "鱼；鱼肉",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "pollastre",
       "pos": "名词 · 阳性",
-      "meaning": "鸡；鸡肉",
       "plural": "pollastres",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "鸡；鸡肉",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "tomàquet",
       "pos": "名词 · 阳性",
-      "meaning": "番茄",
       "plural": "tomàquets",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "番茄",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "poma",
       "pos": "名词 · 阴性",
-      "meaning": "苹果",
       "plural": "pomes",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "苹果",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "mercat",
       "pos": "名词 · 阳性",
-      "meaning": "市场",
       "plural": "mercats",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "市场；集市",
+          "examples": [
+            {
+              "ca": "Vaig al mercat cada dissabte.",
+              "zh": "我每周六去市场。"
+            }
+          ],
+          "collocations": [
+            "mercat municipal",
+            "anar al mercat"
+          ]
+        }
+      ]
     },
     {
       "lemma": "botiga",
       "pos": "名词 · 阴性",
-      "meaning": "商店",
       "plural": "botigues",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "商店",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "preu",
       "pos": "名词 · 阳性",
-      "meaning": "价格",
       "plural": "preus",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "价格",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "diners",
       "pos": "名词 · 阳性复数",
-      "meaning": "钱",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "钱",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "temps",
       "pos": "名词 · 阳性",
-      "meaning": "时间；天气",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "时间",
+          "examples": [
+            {
+              "ca": "No tinc gaire temps.",
+              "zh": "我没有太多时间。"
+            }
+          ],
+          "collocations": [
+            "tenir temps",
+            "perdre el temps"
+          ]
+        },
+        {
+          "zh": "天气",
+          "examples": [
+            {
+              "ca": "Fa bon temps avui.",
+              "zh": "今天天气很好。"
+            }
+          ],
+          "collocations": [
+            "bon temps",
+            "mal temps",
+            "previsió del temps"
+          ]
+        }
+      ]
     },
     {
       "lemma": "dia",
       "pos": "名词 · 阳性",
-      "meaning": "天；日子",
       "plural": "dies",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "天；日子",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "setmana",
       "pos": "名词 · 阴性",
-      "meaning": "星期；周",
       "plural": "setmanes",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "星期；周",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "any",
       "pos": "名词 · 阳性",
-      "meaning": "年",
       "plural": "anys",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "年",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "matí",
       "pos": "名词 · 阳性",
-      "meaning": "早晨",
       "plural": "matins",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "早晨",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "tarda",
       "pos": "名词 · 阴性",
-      "meaning": "下午；傍晚",
       "plural": "tardes",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "下午；傍晚",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "nit",
       "pos": "名词 · 阴性",
-      "meaning": "夜晚",
       "plural": "nits",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "夜晚",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "família",
       "pos": "名词 · 阴性",
-      "meaning": "家庭；家人",
       "plural": "famílies",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "家庭；家人",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "amic",
       "pos": "名词 · 阳性",
-      "meaning": "朋友（男性）",
       "plural": "amics",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "朋友（男性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "amiga",
       "pos": "名词 · 阴性",
-      "meaning": "朋友（女性）",
       "plural": "amigues",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "朋友（女性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "feina",
       "pos": "名词 · 阴性",
-      "meaning": "工作；活儿",
       "plural": "feines",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "工作；活儿",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "llibre",
       "pos": "名词 · 阳性",
-      "meaning": "书",
       "plural": "llibres",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "书",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "música",
       "pos": "名词 · 阴性",
-      "meaning": "音乐",
       "plural": "músiques",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "音乐",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "concert",
       "pos": "名词 · 阳性",
-      "meaning": "音乐会",
       "plural": "concerts",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "音乐会",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "menjar",
       "pos": "动词／名词",
-      "meaning": "吃；食物",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "吃；食物",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "beure",
       "pos": "动词",
-      "meaning": "喝",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "喝",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "comprar",
       "pos": "动词",
-      "meaning": "买；购买",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "买；购买",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "vendre",
       "pos": "动词",
-      "meaning": "卖；出售",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "卖；出售",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "obrir",
       "pos": "动词",
-      "meaning": "打开；开门",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "打开；开门",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "tancar",
       "pos": "动词",
-      "meaning": "关闭；关门",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "关闭；关门",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "arribar",
       "pos": "动词",
-      "meaning": "到达",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "到达",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "sortir",
       "pos": "动词",
-      "meaning": "出去；离开",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "出去；离开",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "entrar",
       "pos": "动词",
-      "meaning": "进入",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "进入",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "viure",
       "pos": "动词",
-      "meaning": "生活；居住",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "生活；居住",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "treballar",
       "pos": "动词",
-      "meaning": "工作",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "工作",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "estudiar",
       "pos": "动词",
-      "meaning": "学习；研究",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "学习；研究",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "llegir",
       "pos": "动词",
-      "meaning": "阅读",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "阅读",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "escriure",
       "pos": "动词",
-      "meaning": "写",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "写",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "escoltar",
       "pos": "动词",
-      "meaning": "听；倾听",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "听；倾听",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "mirar",
       "pos": "动词",
-      "meaning": "看；观看",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "看；观看",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "necessitar",
       "pos": "动词",
-      "meaning": "需要",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "需要",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "voler",
       "pos": "动词",
-      "meaning": "想要；愿意",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "想要；希望",
+          "examples": [
+            {
+              "ca": "Vull un cafè, si us plau.",
+              "zh": "我想要一杯咖啡。"
+            }
+          ],
+          "collocations": [
+            "voler + infinitiu",
+            "voler una cosa"
+          ]
+        },
+        {
+          "zh": "爱；疼爱",
+          "examples": [
+            {
+              "ca": "T'estimo i et vull molt.",
+              "zh": "我爱你，也很疼爱你。"
+            }
+          ],
+          "collocations": [
+            "voler bé a algú"
+          ]
+        }
+      ]
     },
     {
       "lemma": "poder",
       "pos": "动词",
-      "meaning": "能够；可以",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "能够；有能力",
+          "examples": [
+            {
+              "ca": "Avui no puc venir.",
+              "zh": "我今天不能来。"
+            }
+          ],
+          "collocations": [
+            "poder fer una cosa"
+          ]
+        },
+        {
+          "zh": "可以；获准",
+          "examples": [
+            {
+              "ca": "Pots seure aquí.",
+              "zh": "你可以坐在这里。"
+            }
+          ],
+          "collocations": [
+            "es pot...?",
+            "no poder"
+          ]
+        }
+      ]
     },
     {
       "lemma": "saber",
       "pos": "动词",
-      "meaning": "知道；懂得",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "知道；懂得",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "bo",
       "pos": "形容词",
-      "meaning": "好的；美味的（阳性）",
       "plural": "bons",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "好的；美味的（阳性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "bona",
       "pos": "形容词",
-      "meaning": "好的；美味的（阴性）",
       "plural": "bones",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "好的；美味的（阴性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "gran",
       "pos": "形容词",
-      "meaning": "大的；年长的",
       "plural": "grans",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "大的；年长的",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "petit",
       "pos": "形容词",
-      "meaning": "小的（阳性）",
       "plural": "petits",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "小的（阳性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "petita",
       "pos": "形容词",
-      "meaning": "小的（阴性）",
       "plural": "petites",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "小的（阴性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "nou",
       "pos": "形容词",
-      "meaning": "新的（阳性）",
       "plural": "nous",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "新的（阳性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "nova",
       "pos": "形容词",
-      "meaning": "新的（阴性）",
       "plural": "noves",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "新的（阴性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "vell",
       "pos": "形容词",
-      "meaning": "旧的；年老的（阳性）",
       "plural": "vells",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "旧的；年老的（阳性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "vella",
       "pos": "形容词",
-      "meaning": "旧的；年老的（阴性）",
       "plural": "velles",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "旧的；年老的（阴性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "fàcil",
       "pos": "形容词",
-      "meaning": "容易的",
       "plural": "fàcils",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "容易的",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "difícil",
       "pos": "形容词",
-      "meaning": "困难的",
       "plural": "difícils",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "困难的",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "important",
       "pos": "形容词",
-      "meaning": "重要的",
       "plural": "importants",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "重要的",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "bonic",
       "pos": "形容词",
-      "meaning": "漂亮的（阳性）",
       "plural": "bonics",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "漂亮的（阳性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "bonica",
       "pos": "形容词",
-      "meaning": "漂亮的（阴性）",
       "plural": "boniques",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "漂亮的（阴性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "ràpid",
       "pos": "形容词",
-      "meaning": "快的（阳性）",
       "plural": "ràpids",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "快的（阳性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "ràpida",
       "pos": "形容词",
-      "meaning": "快的（阴性）",
       "plural": "ràpides",
-      "dialect": "Català central"
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "快的（阴性）",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "avui",
       "pos": "副词",
-      "meaning": "今天",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "今天",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "ahir",
       "pos": "副词",
-      "meaning": "昨天",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "昨天",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "demà",
       "pos": "副词",
-      "meaning": "明天",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "明天",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "ara",
       "pos": "副词",
-      "meaning": "现在",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "现在",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "sempre",
       "pos": "副词",
-      "meaning": "总是；一直",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "总是；一直",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "mai",
       "pos": "副词",
-      "meaning": "从不；从来没有",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "从不；从来没有",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "també",
       "pos": "副词",
-      "meaning": "也",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "也",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "només",
       "pos": "副词",
-      "meaning": "仅仅；只",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "仅仅；只",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "molt",
       "pos": "副词／形容词",
-      "meaning": "很；非常；多",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "很；非常；多",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "poc",
       "pos": "副词／形容词",
-      "meaning": "少；不多",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "少；不多",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "aquí",
       "pos": "副词",
-      "meaning": "这里",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "这里",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "allà",
       "pos": "副词",
-      "meaning": "那里",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "那里",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "però",
       "pos": "连词",
-      "meaning": "但是；然而",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "但是；然而",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "perquè",
       "pos": "连词",
-      "meaning": "因为；为了",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "因为；为了",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "amb",
       "pos": "介词",
-      "meaning": "和；用；带着",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "和；用；带着",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "sense",
       "pos": "介词",
-      "meaning": "没有；不带",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "没有；不带",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "entre",
       "pos": "介词",
-      "meaning": "在……之间",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "在……之间",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "sobre",
       "pos": "介词／副词",
-      "meaning": "关于；在……上面",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "关于；在……上面",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "després",
       "pos": "副词",
-      "meaning": "之后；后来",
-      "plural": "—",
-      "dialect": "Català central"
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "之后；后来",
+          "examples": [],
+          "collocations": []
+        }
+      ]
     },
     {
       "lemma": "abans",
       "pos": "副词",
-      "meaning": "之前",
-      "plural": "—",
+      "plural": null,
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "之前",
+          "examples": [],
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "lemma": "parlar",
+      "pos": "动词 · 第一变位（规则）",
+      "meanings": [
+        {
+          "zh": "说；讲（某种语言）",
+          "examples": [
+            {
+              "ca": "Parlo català i castellà.",
+              "zh": "我说加泰罗尼亚语和西班牙语。"
+            }
+          ],
+          "collocations": [
+            "parlar català",
+            "parlar anglès",
+            "parlar una llengua"
+          ]
+        },
+        {
+          "zh": "谈论；讨论某事",
+          "examples": [
+            {
+              "ca": "Hem parlat de música.",
+              "zh": "我们谈了音乐。"
+            }
+          ],
+          "collocations": [
+            "parlar de política",
+            "parlar d'un tema"
+          ]
+        },
+        {
+          "zh": "与某人交谈；和某人说话",
+          "examples": [
+            {
+              "ca": "Vull parlar amb tu.",
+              "zh": "我想和你谈谈。"
+            }
+          ],
+          "collocations": [
+            "parlar amb algú",
+            "parlar per telèfon"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "parlat",
+        "gerund": "parlant",
+        "auxiliary": "haver"
+      },
       "dialect": "Català central"
     }
   ]

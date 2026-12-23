@@ -1,395 +1,576 @@
 {
   "metadata": {
     "dialect": "Català central",
-    "version": "0.2.0",
-    "note": "parlar 为完整示范变位；其他动词后续逐一补全，不对未录入的形式进行猜测。"
+    "version": "0.3.0",
+    "note": "反查索引由原词库中实际录入的变位表生成；当前完整覆盖范围仅限 parl​​ar。未收录形式不会猜测。"
   },
   "verbs": [
     {
       "lemma": "parlar",
-      "meaning": "说；讲话；谈论",
       "class": "第一变位 · 规则动词",
-      "tenses": {
-        "直陈式 · Indicatiu": {
-          "现在时 · Present": [
-            [
-              "jo",
-              "parlo"
-            ],
-            [
-              "tu",
-              "parles"
-            ],
-            [
-              "ell/ella/vostè",
-              "parla"
-            ],
-            [
-              "nosaltres",
-              "parlem"
-            ],
-            [
-              "vosaltres",
-              "parleu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlen"
-            ]
-          ],
-          "未完成过去时 · Imperfet": [
-            [
-              "jo",
-              "parlava"
-            ],
-            [
-              "tu",
-              "parlaves"
-            ],
-            [
-              "ell/ella/vostè",
-              "parlava"
-            ],
-            [
-              "nosaltres",
-              "parlàvem"
-            ],
-            [
-              "vosaltres",
-              "parlàveu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlaven"
-            ]
-          ],
-          "简单过去时 · Passat simple": [
-            [
-              "jo",
-              "parlí"
-            ],
-            [
-              "tu",
-              "parlares"
-            ],
-            [
-              "ell/ella/vostè",
-              "parlà"
-            ],
-            [
-              "nosaltres",
-              "parlàrem"
-            ],
-            [
-              "vosaltres",
-              "parlàreu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlaren"
-            ]
-          ],
-          "现在完成时 · Perfet": [
-            [
-              "jo",
-              "he parlat"
-            ],
-            [
-              "tu",
-              "has parlat"
-            ],
-            [
-              "ell/ella/vostè",
-              "ha parlat"
-            ],
-            [
-              "nosaltres",
-              "hem parlat"
-            ],
-            [
-              "vosaltres",
-              "heu parlat"
-            ],
-            [
-              "ells/elles/vostès",
-              "han parlat"
-            ]
-          ],
-          "过去完成时 · Plusquamperfet": [
-            [
-              "jo",
-              "havia parlat"
-            ],
-            [
-              "tu",
-              "havies parlat"
-            ],
-            [
-              "ell/ella/vostè",
-              "havia parlat"
-            ],
-            [
-              "nosaltres",
-              "havíem parlat"
-            ],
-            [
-              "vosaltres",
-              "havíeu parlat"
-            ],
-            [
-              "ells/elles/vostès",
-              "havien parlat"
-            ]
-          ],
-          "将来时 · Futur": [
-            [
-              "jo",
-              "parlaré"
-            ],
-            [
-              "tu",
-              "parlaràs"
-            ],
-            [
-              "ell/ella/vostè",
-              "parlarà"
-            ],
-            [
-              "nosaltres",
-              "parlarem"
-            ],
-            [
-              "vosaltres",
-              "parlareu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlaran"
-            ]
-          ],
-          "条件式 · Condicional": [
-            [
-              "jo",
-              "parlaria"
-            ],
-            [
-              "tu",
-              "parlaries"
-            ],
-            [
-              "ell/ella/vostè",
-              "parlaria"
-            ],
-            [
-              "nosaltres",
-              "parlaríem"
-            ],
-            [
-              "vosaltres",
-              "parlaríeu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlarien"
-            ]
-          ]
-        },
-        "虚拟式 · Subjuntiu": {
-          "现在时 · Present": [
-            [
-              "jo",
-              "parli"
-            ],
-            [
-              "tu",
-              "parlis"
-            ],
-            [
-              "ell/ella/vostè",
-              "parli"
-            ],
-            [
-              "nosaltres",
-              "parlem"
-            ],
-            [
-              "vosaltres",
-              "parleu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlin"
-            ]
-          ],
-          "未完成过去时 · Imperfet": [
-            [
-              "jo",
-              "parlés"
-            ],
-            [
-              "tu",
-              "parlessis"
-            ],
-            [
-              "ell/ella/vostè",
-              "parlés"
-            ],
-            [
-              "nosaltres",
-              "parléssim"
-            ],
-            [
-              "vosaltres",
-              "parléssiu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlessin"
-            ]
-          ],
-          "现在完成时 · Perfet": [
-            [
-              "jo",
-              "hagi parlat"
-            ],
-            [
-              "tu",
-              "hagis parlat"
-            ],
-            [
-              "ell/ella/vostè",
-              "hagi parlat"
-            ],
-            [
-              "nosaltres",
-              "hàgim parlat"
-            ],
-            [
-              "vosaltres",
-              "hàgiu parlat"
-            ],
-            [
-              "ells/elles/vostès",
-              "hagin parlat"
-            ]
-          ],
-          "过去完成时 · Plusquamperfet": [
-            [
-              "jo",
-              "hagués parlat"
-            ],
-            [
-              "tu",
-              "haguessis parlat"
-            ],
-            [
-              "ell/ella/vostè",
-              "hagués parlat"
-            ],
-            [
-              "nosaltres",
-              "haguéssim parlat"
-            ],
-            [
-              "vosaltres",
-              "haguéssiu parlat"
-            ],
-            [
-              "ells/elles/vostès",
-              "haguessin parlat"
-            ]
-          ]
-        },
-        "命令式 · Imperatiu": {
-          "肯定命令式 · Afirmatiu": [
-            [
-              "tu",
-              "parla"
-            ],
-            [
-              "ell/ella/vostè",
-              "parli"
-            ],
-            [
-              "nosaltres",
-              "parlem"
-            ],
-            [
-              "vosaltres",
-              "parleu"
-            ],
-            [
-              "ells/elles/vostès",
-              "parlin"
-            ]
-          ],
-          "否定命令式 · Negatiu": [
-            [
-              "tu",
-              "no parlis"
-            ],
-            [
-              "ell/ella/vostè",
-              "no parli"
-            ],
-            [
-              "nosaltres",
-              "no parlem"
-            ],
-            [
-              "vosaltres",
-              "no parleu"
-            ],
-            [
-              "ells/elles/vostès",
-              "no parlin"
-            ]
-          ]
-        },
-        "非限定形式 · Formes no personals": {
-          "不定式 · Infinitiu": [
-            [
-              "",
-              "parlar"
-            ]
-          ],
-          "复合不定式 · Infinitiu compost": [
-            [
-              "",
-              "haver parlat"
-            ]
-          ],
-          "副动词 · Gerundi": [
-            [
-              "",
-              "parlant"
-            ]
-          ],
-          "复合副动词 · Gerundi compost": [
-            [
-              "",
-              "havent parlat"
-            ]
-          ],
-          "过去分词 · Participi": [
-            [
-              "阳性单数",
-              "parlat"
-            ],
-            [
-              "阴性单数",
-              "parlada"
-            ],
-            [
-              "阳性复数",
-              "parlats"
-            ],
-            [
-              "阴性复数",
-              "parlades"
-            ]
-          ]
-        }
+      "participle": "parlat",
+      "gerund": "parlant",
+      "forms": {
+        "parlo": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在时 · Present",
+            "person": "jo"
+          }
+        ],
+        "parles": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在时 · Present",
+            "person": "tu"
+          }
+        ],
+        "parla": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在时 · Present",
+            "person": "ell/ella/vostè"
+          },
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "肯定命令式 · Afirmatiu",
+            "person": "tu"
+          }
+        ],
+        "parlem": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在时 · Present",
+            "person": "nosaltres"
+          },
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在时 · Present",
+            "person": "nosaltres"
+          },
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "肯定命令式 · Afirmatiu",
+            "person": "nosaltres"
+          }
+        ],
+        "parleu": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在时 · Present",
+            "person": "vosaltres"
+          },
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在时 · Present",
+            "person": "vosaltres"
+          },
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "肯定命令式 · Afirmatiu",
+            "person": "vosaltres"
+          }
+        ],
+        "parlen": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在时 · Present",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parlava": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "jo"
+          },
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "parlaves": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "tu"
+          }
+        ],
+        "parlàvem": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "nosaltres"
+          }
+        ],
+        "parlàveu": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "vosaltres"
+          }
+        ],
+        "parlaven": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parlí": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "简单过去时 · Passat simple",
+            "person": "jo"
+          }
+        ],
+        "parlares": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "简单过去时 · Passat simple",
+            "person": "tu"
+          }
+        ],
+        "parlà": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "简单过去时 · Passat simple",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "parlàrem": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "简单过去时 · Passat simple",
+            "person": "nosaltres"
+          }
+        ],
+        "parlàreu": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "简单过去时 · Passat simple",
+            "person": "vosaltres"
+          }
+        ],
+        "parlaren": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "简单过去时 · Passat simple",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "he parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "jo"
+          }
+        ],
+        "has parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "tu"
+          }
+        ],
+        "ha parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "hem parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "nosaltres"
+          }
+        ],
+        "heu parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "vosaltres"
+          }
+        ],
+        "han parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "havia parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "jo"
+          },
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "havies parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "tu"
+          }
+        ],
+        "havíem parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "nosaltres"
+          }
+        ],
+        "havíeu parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "vosaltres"
+          }
+        ],
+        "havien parlat": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parlaré": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "将来时 · Futur",
+            "person": "jo"
+          }
+        ],
+        "parlaràs": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "将来时 · Futur",
+            "person": "tu"
+          }
+        ],
+        "parlarà": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "将来时 · Futur",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "parlarem": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "将来时 · Futur",
+            "person": "nosaltres"
+          }
+        ],
+        "parlareu": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "将来时 · Futur",
+            "person": "vosaltres"
+          }
+        ],
+        "parlaran": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "将来时 · Futur",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parlaria": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "条件式 · Condicional",
+            "person": "jo"
+          },
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "条件式 · Condicional",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "parlaries": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "条件式 · Condicional",
+            "person": "tu"
+          }
+        ],
+        "parlaríem": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "条件式 · Condicional",
+            "person": "nosaltres"
+          }
+        ],
+        "parlaríeu": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "条件式 · Condicional",
+            "person": "vosaltres"
+          }
+        ],
+        "parlarien": [
+          {
+            "mood": "直陈式 · Indicatiu",
+            "tense": "条件式 · Condicional",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parli": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在时 · Present",
+            "person": "jo"
+          },
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在时 · Present",
+            "person": "ell/ella/vostè"
+          },
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "肯定命令式 · Afirmatiu",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "parlis": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在时 · Present",
+            "person": "tu"
+          }
+        ],
+        "parlin": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在时 · Present",
+            "person": "ells/elles/vostès"
+          },
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "肯定命令式 · Afirmatiu",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parlés": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "jo"
+          },
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "parlessis": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "tu"
+          }
+        ],
+        "parléssim": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "nosaltres"
+          }
+        ],
+        "parléssiu": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "vosaltres"
+          }
+        ],
+        "parlessin": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "未完成过去时 · Imperfet",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "hagi parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "jo"
+          },
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "hagis parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "tu"
+          }
+        ],
+        "hàgim parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "nosaltres"
+          }
+        ],
+        "hàgiu parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "vosaltres"
+          }
+        ],
+        "hagin parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "现在完成时 · Perfet",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "hagués parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "jo"
+          },
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "haguessis parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "tu"
+          }
+        ],
+        "haguéssim parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "nosaltres"
+          }
+        ],
+        "haguéssiu parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "vosaltres"
+          }
+        ],
+        "haguessin parlat": [
+          {
+            "mood": "虚拟式 · Subjuntiu",
+            "tense": "过去完成时 · Plusquamperfet",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "no parlis": [
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "否定命令式 · Negatiu",
+            "person": "tu"
+          }
+        ],
+        "no parli": [
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "否定命令式 · Negatiu",
+            "person": "ell/ella/vostè"
+          }
+        ],
+        "no parlem": [
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "否定命令式 · Negatiu",
+            "person": "nosaltres"
+          }
+        ],
+        "no parleu": [
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "否定命令式 · Negatiu",
+            "person": "vosaltres"
+          }
+        ],
+        "no parlin": [
+          {
+            "mood": "命令式 · Imperatiu",
+            "tense": "否定命令式 · Negatiu",
+            "person": "ells/elles/vostès"
+          }
+        ],
+        "parlar": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "不定式 · Infinitiu",
+            "person": ""
+          }
+        ],
+        "haver parlat": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "复合不定式 · Infinitiu compost",
+            "person": ""
+          }
+        ],
+        "parlant": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "副动词 · Gerundi",
+            "person": ""
+          }
+        ],
+        "havent parlat": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "复合副动词 · Gerundi compost",
+            "person": ""
+          }
+        ],
+        "parlat": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "过去分词 · Participi",
+            "person": "阳性单数"
+          }
+        ],
+        "parlada": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "过去分词 · Participi",
+            "person": "阴性单数"
+          }
+        ],
+        "parlats": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "过去分词 · Participi",
+            "person": "阳性复数"
+          }
+        ],
+        "parlades": [
+          {
+            "mood": "非限定形式 · Formes no personals",
+            "tense": "过去分词 · Participi",
+            "person": "阴性复数"
+          }
+        ]
       }
     }
   ]
