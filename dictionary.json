@@ -2,8 +2,10 @@
   "metadata": {
     "title": "Català–中文词库",
     "dialect": "Català central",
-    "version": "0.3.0",
-    "note": "由原 v0.2 首批词条升级。核心词条增加分义、例句和搭配；其余词条保留原释义，后续逐步补充。"
+    "version": "0.4.0",
+    "note": "v0.4 扩充日常生活、购物饮食、住房、交通旅行、健康、文化艺术、新闻社会、行政手续、工作和语言学习等主题。新增词条含中文释义、Català central 例句及中文翻译。词库仍在持续校订，不等同于完整权威词典。",
+    "entry_count": 442,
+    "new_entries_in_this_release": 355
   },
   "entries": [
     {
@@ -471,7 +473,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "menjat",
+        "gerund": "menjant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "beure",
@@ -484,7 +491,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "begut",
+        "gerund": "bevent",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "comprar",
@@ -497,7 +509,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "comprat",
+        "gerund": "comprant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "vendre",
@@ -510,7 +527,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "venut",
+        "gerund": "venent",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "obrir",
@@ -523,7 +545,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "obert",
+        "gerund": "obrint",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "tancar",
@@ -536,7 +563,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "tancat",
+        "gerund": "tancant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "arribar",
@@ -549,7 +581,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "arribat",
+        "gerund": "arribant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "sortir",
@@ -562,7 +599,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "sortit",
+        "gerund": "sortint",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "entrar",
@@ -575,7 +617,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "entrat",
+        "gerund": "entrant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "viure",
@@ -627,7 +674,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "llegit",
+        "gerund": "llegint",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "escriure",
@@ -640,7 +692,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "escrit",
+        "gerund": "escrivint",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "escoltar",
@@ -653,7 +710,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "escoltat",
+        "gerund": "escoltant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "mirar",
@@ -666,7 +728,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "mirat",
+        "gerund": "mirant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "necessitar",
@@ -679,7 +746,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "necessitat",
+        "gerund": "necessitant",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "voler",
@@ -758,7 +830,12 @@
           "examples": [],
           "collocations": []
         }
-      ]
+      ],
+      "verb_info": {
+        "participle": "sabut",
+        "gerund": "sabent",
+        "auxiliary": "haver"
+      }
     },
     {
       "lemma": "bo",
@@ -1279,6 +1356,7192 @@
         "auxiliary": "haver"
       },
       "dialect": "Català central"
+    },
+    {
+      "lemma": "aviat",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "很快；不久",
+          "examples": [
+            {
+              "ca": "Ens veurem aviat.",
+              "zh": "我们很快会再见面。"
+            }
+          ],
+          "collocations": [
+            "fins aviat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "encara",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "还；仍然；甚至",
+          "examples": [
+            {
+              "ca": "Encara plou.",
+              "zh": "还在下雨。"
+            }
+          ],
+          "collocations": [
+            "encara no",
+            "encara que"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "gaire",
+      "pos": "副词/限定词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "多少；很（常用于否定、疑问或比较结构）",
+          "examples": [
+            {
+              "ca": "No tinc gaire gana.",
+              "zh": "我不太饿。"
+            }
+          ],
+          "collocations": [
+            "no gaire"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "gairebé",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "几乎；差不多",
+          "examples": [
+            {
+              "ca": "Gairebé he acabat.",
+              "zh": "我差不多做完了。"
+            }
+          ],
+          "collocations": [
+            "gairebé sempre"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "potser",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "也许；可能",
+          "examples": [
+            {
+              "ca": "Potser vindré demà.",
+              "zh": "我也许明天来。"
+            }
+          ],
+          "collocations": [
+            "potser sí",
+            "potser no"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sobretot",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "尤其；最重要的是",
+          "examples": [
+            {
+              "ca": "M'agrada sobretot la música barroca.",
+              "zh": "我尤其喜欢巴洛克音乐。"
+            }
+          ],
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "lemma": "tampoc",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "也不；也没有",
+          "examples": [
+            {
+              "ca": "Jo tampoc no ho sé.",
+              "zh": "我也不知道。"
+            }
+          ],
+          "collocations": [
+            "ni... tampoc"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "llavors",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "那时；那么；于是",
+          "examples": [
+            {
+              "ca": "Llavors encara estudiava.",
+              "zh": "那时我还在读书。"
+            }
+          ],
+          "collocations": [
+            "des de llavors"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "així",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "这样；如此",
+          "examples": [
+            {
+              "ca": "Fes-ho així, si us plau.",
+              "zh": "请这样做。"
+            }
+          ],
+          "collocations": [
+            "així mateix",
+            "així que"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dins",
+      "pos": "介词/副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "里面；在……里面",
+          "examples": [
+            {
+              "ca": "Les claus són dins la bossa.",
+              "zh": "钥匙在包里面。"
+            }
+          ],
+          "collocations": [
+            "dins de casa"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "fora",
+      "pos": "副词/介词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "外面；在……之外",
+          "examples": [
+            {
+              "ca": "Avui dinarem fora.",
+              "zh": "今天我们在外面吃午饭。"
+            }
+          ],
+          "collocations": [
+            "fora de Barcelona"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "damunt",
+      "pos": "副词/介词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "上面；在……上方",
+          "examples": [
+            {
+              "ca": "Deixa el llibre damunt la taula.",
+              "zh": "把书放在桌子上。"
+            }
+          ],
+          "collocations": [
+            "damunt de"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sota",
+      "pos": "介词/副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "下面；在……之下",
+          "examples": [
+            {
+              "ca": "El gat dorm sota el llit.",
+              "zh": "猫睡在床底下。"
+            }
+          ],
+          "collocations": [
+            "sota la pluja"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "durant",
+      "pos": "介词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "在……期间",
+          "examples": [
+            {
+              "ca": "Durant l'estiu fa molta calor.",
+              "zh": "夏天期间天气很热。"
+            }
+          ],
+          "collocations": [
+            "durant el dia"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "donar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "给；提供；产生",
+          "examples": [
+            {
+              "ca": "Em pots donar un cop de mà?",
+              "zh": "你能帮我一把吗？"
+            }
+          ],
+          "collocations": [
+            "donar les gràcies",
+            "donar suport"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "donat",
+        "gerund": "donant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "tornar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "回来；返回；再做一次",
+          "examples": [
+            {
+              "ca": "Demà torno a Barcelona.",
+              "zh": "我明天回巴塞罗那。"
+            }
+          ],
+          "collocations": [
+            "tornar a casa",
+            "tornar a fer"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "tornat",
+        "gerund": "tornant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "quedar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "留下；停留；约定见面",
+          "examples": [
+            {
+              "ca": "Hem quedat a les set.",
+              "zh": "我们约好七点见面。"
+            }
+          ],
+          "collocations": [
+            "quedar amb algú",
+            "quedar-se a casa"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "quedat",
+        "gerund": "quedant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "trobar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "找到；遇见；认为",
+          "examples": [
+            {
+              "ca": "No trobo les claus.",
+              "zh": "我找不到钥匙。"
+            }
+          ],
+          "collocations": [
+            "trobar a faltar",
+            "trobar-se bé"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "trobat",
+        "gerund": "trobant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "portar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "携带；带来；穿戴；持续（时间）",
+          "examples": [
+            {
+              "ca": "Avui porto una jaqueta blava.",
+              "zh": "我今天穿一件蓝色夹克。"
+            }
+          ],
+          "collocations": [
+            "portar ulleres"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "portat",
+        "gerund": "portant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "posar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "放；摆；穿上",
+          "examples": [
+            {
+              "ca": "Posa el got aquí.",
+              "zh": "把杯子放在这里。"
+            }
+          ],
+          "collocations": [
+            "posar la taula",
+            "posar-se l'abric"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "posat",
+        "gerund": "posant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "deixar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "留下；让；停止",
+          "examples": [
+            {
+              "ca": "Deixa les claus a l'entrada.",
+              "zh": "把钥匙留在入口处。"
+            }
+          ],
+          "collocations": [
+            "deixar de fer"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "deixat",
+        "gerund": "deixant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "passar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "经过；发生；度过；递给",
+          "examples": [
+            {
+              "ca": "Què ha passat?",
+              "zh": "发生什么事了？"
+            }
+          ],
+          "collocations": [
+            "passar el temps"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "passat",
+        "gerund": "passant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "començar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "开始",
+          "examples": [
+            {
+              "ca": "La pel·lícula comença a les nou.",
+              "zh": "电影九点开始。"
+            }
+          ],
+          "collocations": [
+            "començar a + infinitiu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "començat",
+        "gerund": "començant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "acabar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "结束；完成",
+          "examples": [
+            {
+              "ca": "He acabat la feina.",
+              "zh": "我完成工作了。"
+            }
+          ],
+          "collocations": [
+            "acabar de + infinitiu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "acabat",
+        "gerund": "acabant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "esperar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "等待；希望",
+          "examples": [
+            {
+              "ca": "T'espero davant del teatre.",
+              "zh": "我在剧院门口等你。"
+            }
+          ],
+          "collocations": [
+            "esperar l'autobús"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "esperat",
+        "gerund": "esperant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "semblar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "似乎；看起来；显得",
+          "examples": [
+            {
+              "ca": "Aquesta idea em sembla interessant.",
+              "zh": "我觉得这个想法很有意思。"
+            }
+          ],
+          "collocations": [
+            "semblar bé"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pensar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "思考；认为；打算",
+          "examples": [
+            {
+              "ca": "Què en penses?",
+              "zh": "你怎么看？"
+            }
+          ],
+          "collocations": [
+            "pensar en"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "pensat",
+        "gerund": "pensant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "recordar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "记得；回忆；提醒",
+          "examples": [
+            {
+              "ca": "No recordo el seu nom.",
+              "zh": "我不记得他的名字。"
+            }
+          ],
+          "collocations": [
+            "recordar una cosa"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "recordat",
+        "gerund": "recordant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "oblidar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "忘记",
+          "examples": [
+            {
+              "ca": "He oblidat el paraigua.",
+              "zh": "我忘记带雨伞了。"
+            }
+          ],
+          "collocations": [
+            "oblidar-se de"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "oblidat",
+        "gerund": "oblidant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "entendre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "理解；听懂",
+          "examples": [
+            {
+              "ca": "No entenc aquesta paraula.",
+              "zh": "我不理解这个词。"
+            }
+          ],
+          "collocations": [
+            "entendre una pregunta"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "entès",
+        "gerund": "entenent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "aprendre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "学习；学会",
+          "examples": [
+            {
+              "ca": "Aprenc català cada dia.",
+              "zh": "我每天学加泰罗尼亚语。"
+            }
+          ],
+          "collocations": [
+            "aprendre una llengua"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "après",
+        "gerund": "aprenent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "sentir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "听见；感觉；感到遗憾",
+          "examples": [
+            {
+              "ca": "Sento soroll al carrer.",
+              "zh": "我听见街上有声音。"
+            }
+          ],
+          "collocations": [
+            "sentir fred",
+            "ho sento"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "sentit",
+        "gerund": "sentint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "veure",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "看见；观看；见面",
+          "examples": [
+            {
+              "ca": "Ens veiem demà.",
+              "zh": "我们明天见。"
+            }
+          ],
+          "collocations": [
+            "veure una exposició"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "vist",
+        "gerund": "veient",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "cuinar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "烹饪；做饭",
+          "examples": [
+            {
+              "ca": "Avui cuino peix al forn.",
+              "zh": "今天我烤鱼。"
+            }
+          ],
+          "collocations": [
+            "cuinar a casa"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "cuinat",
+        "gerund": "cuinant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "pagar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "支付；付款",
+          "examples": [
+            {
+              "ca": "Puc pagar amb targeta?",
+              "zh": "我可以刷卡吗？"
+            }
+          ],
+          "collocations": [
+            "pagar en efectiu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "pagat",
+        "gerund": "pagant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "costar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "花费；价格为；费力",
+          "examples": [
+            {
+              "ca": "Quant costa aquest llibre?",
+              "zh": "这本书多少钱？"
+            }
+          ],
+          "collocations": [
+            "costar diners"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "netejar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "清洁；打扫",
+          "examples": [
+            {
+              "ca": "Netejo la cuina després de sopar.",
+              "zh": "晚饭后我打扫厨房。"
+            }
+          ],
+          "collocations": [
+            "netejar la casa"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "netejat",
+        "gerund": "netejant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "rentar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "洗；清洗",
+          "examples": [
+            {
+              "ca": "He de rentar la roba.",
+              "zh": "我得洗衣服。"
+            }
+          ],
+          "collocations": [
+            "rentar-se les mans"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "rentat",
+        "gerund": "rentant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "descansar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "休息",
+          "examples": [
+            {
+              "ca": "Necessito descansar una estona.",
+              "zh": "我需要休息一会儿。"
+            }
+          ],
+          "collocations": [
+            "descansar bé"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dormir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "睡觉",
+          "examples": [
+            {
+              "ca": "Ahir vaig dormir molt bé.",
+              "zh": "我昨天睡得很好。"
+            }
+          ],
+          "collocations": [
+            "anar a dormir"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "dormit",
+        "gerund": "dormint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "caminar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "走路；步行",
+          "examples": [
+            {
+              "ca": "M'agrada caminar vora el mar.",
+              "zh": "我喜欢在海边散步。"
+            }
+          ],
+          "collocations": [
+            "caminar una estona"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "caminat",
+        "gerund": "caminant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "córrer",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "跑；奔跑",
+          "examples": [
+            {
+              "ca": "No cal córrer, tenim temps.",
+              "zh": "不用跑，我们有时间。"
+            }
+          ],
+          "collocations": [
+            "córrer pel parc"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "corregut",
+        "gerund": "corrent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "pujar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "上去；上升；登上",
+          "examples": [
+            {
+              "ca": "Pugem al tercer pis amb ascensor.",
+              "zh": "我们乘电梯上三楼。"
+            }
+          ],
+          "collocations": [
+            "pujar les escales"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "pujat",
+        "gerund": "pujant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "baixar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "下来；下降；下车",
+          "examples": [
+            {
+              "ca": "Baixo a la parada següent.",
+              "zh": "我在下一站下车。"
+            }
+          ],
+          "collocations": [
+            "baixar del metro"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "baixat",
+        "gerund": "baixant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "viatjar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "旅行；出行",
+          "examples": [
+            {
+              "ca": "Aquest estiu viatjarem pel nord d'Itàlia.",
+              "zh": "今年夏天我们去意大利北部旅行。"
+            }
+          ],
+          "collocations": [
+            "viatjar en tren"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "viatjat",
+        "gerund": "viatjant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "reservar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "预订；保留",
+          "examples": [
+            {
+              "ca": "Voldria reservar una taula per a dues persones.",
+              "zh": "我想预订一张两人桌。"
+            }
+          ],
+          "collocations": [
+            "reservar una habitació"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "reservat",
+        "gerund": "reservant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "perdre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "丢失；错过；失去",
+          "examples": [
+            {
+              "ca": "He perdut l'autobús.",
+              "zh": "我错过了公交车。"
+            }
+          ],
+          "collocations": [
+            "perdre el tren"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "perdut",
+        "gerund": "perdent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "guanyar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "赢得；赚取",
+          "examples": [
+            {
+              "ca": "Ha guanyat el primer premi.",
+              "zh": "他/她赢得了一等奖。"
+            }
+          ],
+          "collocations": [
+            "guanyar diners"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "guanyat",
+        "gerund": "guanyant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "ajudar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "帮助",
+          "examples": [
+            {
+              "ca": "Em pots ajudar amb aquesta bossa?",
+              "zh": "你能帮我拿一下这个包吗？"
+            }
+          ],
+          "collocations": [
+            "ajudar algú"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "ajudat",
+        "gerund": "ajudant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "trucar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "打电话；敲门",
+          "examples": [
+            {
+              "ca": "Et truco aquesta tarda.",
+              "zh": "我今天下午给你打电话。"
+            }
+          ],
+          "collocations": [
+            "trucar a algú"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "trucat",
+        "gerund": "trucant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "enviar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "发送；寄送",
+          "examples": [
+            {
+              "ca": "T'envio l'adreça per missatge.",
+              "zh": "我通过消息把地址发给你。"
+            }
+          ],
+          "collocations": [
+            "enviar un correu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "enviat",
+        "gerund": "enviant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "rebre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "收到；接收",
+          "examples": [
+            {
+              "ca": "He rebut el teu missatge.",
+              "zh": "我收到你的消息了。"
+            }
+          ],
+          "collocations": [
+            "rebre una carta"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "rebut",
+        "gerund": "rebent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "demanar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "请求；询问；点（餐）",
+          "examples": [
+            {
+              "ca": "Voldria demanar un cafè amb llet.",
+              "zh": "我想点一杯牛奶咖啡。"
+            }
+          ],
+          "collocations": [
+            "demanar el compte"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "demanat",
+        "gerund": "demanant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "respondre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "回答；回应",
+          "examples": [
+            {
+              "ca": "Encara no m'ha respost.",
+              "zh": "他/她还没有回复我。"
+            }
+          ],
+          "collocations": [
+            "respondre una pregunta"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "respost",
+        "gerund": "responent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "explicar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "解释；讲述",
+          "examples": [
+            {
+              "ca": "M'ho pots explicar una altra vegada?",
+              "zh": "你能再给我解释一遍吗？"
+            }
+          ],
+          "collocations": [
+            "explicar una història"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "explicat",
+        "gerund": "explicant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "canviar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "改变；更换；兑换",
+          "examples": [
+            {
+              "ca": "Vull canviar de seient.",
+              "zh": "我想换个座位。"
+            }
+          ],
+          "collocations": [
+            "canviar de tren"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "canviat",
+        "gerund": "canviant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "triar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "选择；挑选",
+          "examples": [
+            {
+              "ca": "Encara no he triat el menú.",
+              "zh": "我还没选菜单。"
+            }
+          ],
+          "collocations": [
+            "triar una opció"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "triat",
+        "gerund": "triant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "decidir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "决定",
+          "examples": [
+            {
+              "ca": "Ho decidiré demà.",
+              "zh": "我明天决定。"
+            }
+          ],
+          "collocations": [
+            "decidir-se per"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "decidit",
+        "gerund": "decidint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "preferir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "更喜欢；宁愿",
+          "examples": [
+            {
+              "ca": "Prefereixo el te al cafè.",
+              "zh": "比起咖啡，我更喜欢茶。"
+            }
+          ],
+          "collocations": [
+            "preferir una cosa a una altra"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "preferit",
+        "gerund": "preferint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "possible",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "可能的；可行的",
+          "examples": [
+            {
+              "ca": "És possible arribar-hi en metro.",
+              "zh": "可以乘地铁到那里。"
+            }
+          ],
+          "collocations": [
+            "si és possible"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "necessari",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "必要的；必需的",
+          "examples": [
+            {
+              "ca": "No és necessari reservar.",
+              "zh": "没有必要预订。"
+            }
+          ],
+          "collocations": [
+            "ser necessari"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "lliure",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "空闲的；自由的；空着的",
+          "examples": [
+            {
+              "ca": "Tens la tarda lliure?",
+              "zh": "你下午有空吗？"
+            }
+          ],
+          "collocations": [
+            "temps lliure",
+            "plaça lliure"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ple",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "满的；充满的",
+          "examples": [
+            {
+              "ca": "L'autobús va ple.",
+              "zh": "公交车满员了。"
+            }
+          ],
+          "collocations": [
+            "ple de gent"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "buit",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "空的；空荡的",
+          "examples": [
+            {
+              "ca": "La sala és buida.",
+              "zh": "大厅是空的。"
+            }
+          ],
+          "collocations": [
+            "ampolla buida"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ample",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "宽的；宽阔的",
+          "examples": [
+            {
+              "ca": "Aquest carrer és molt ample.",
+              "zh": "这条街很宽。"
+            }
+          ],
+          "collocations": [
+            "carrer ample"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "estret",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "窄的；狭窄的",
+          "examples": [
+            {
+              "ca": "El passadís és massa estret.",
+              "zh": "走廊太窄了。"
+            }
+          ],
+          "collocations": [
+            "carrer estret"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "còmode",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "舒适的；方便的",
+          "examples": [
+            {
+              "ca": "Aquestes sabates són molt còmodes.",
+              "zh": "这双鞋很舒服。"
+            }
+          ],
+          "collocations": [
+            "llit còmode"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "tranquil",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "安静的；平静的",
+          "examples": [
+            {
+              "ca": "És un barri tranquil.",
+              "zh": "这是一个安静的街区。"
+            }
+          ],
+          "collocations": [
+            "un lloc tranquil"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "saludable",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "健康的；有益健康的",
+          "examples": [
+            {
+              "ca": "És important seguir una dieta saludable.",
+              "zh": "保持健康饮食很重要。"
+            }
+          ],
+          "collocations": [
+            "alimentació saludable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dolç",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "甜的；温柔的",
+          "examples": [
+            {
+              "ca": "Aquest préssec és molt dolç.",
+              "zh": "这个桃子很甜。"
+            }
+          ],
+          "collocations": [
+            "gust dolç"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "salat",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "咸的",
+          "examples": [
+            {
+              "ca": "La sopa és una mica salada.",
+              "zh": "汤有点咸。"
+            }
+          ],
+          "collocations": [
+            "massa salat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "àcid",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "酸的；酸性的",
+          "examples": [
+            {
+              "ca": "Aquest iogurt té un gust una mica àcid.",
+              "zh": "这款酸奶味道有点酸。"
+            }
+          ],
+          "collocations": [
+            "gust àcid"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "amarg",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "苦的",
+          "examples": [
+            {
+              "ca": "El cafè sense sucre és amarg.",
+              "zh": "不加糖的咖啡是苦的。"
+            }
+          ],
+          "collocations": [
+            "gust amarg"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "fresc",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "新鲜的；凉爽的",
+          "examples": [
+            {
+              "ca": "Prefereixo comprar peix fresc.",
+              "zh": "我更喜欢买新鲜鱼。"
+            }
+          ],
+          "collocations": [
+            "producte fresc"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "plaça",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "广场；座位；职位",
+          "examples": [
+            {
+              "ca": "Ens trobem a la plaça Catalunya.",
+              "zh": "我们在加泰罗尼亚广场见面。"
+            }
+          ],
+          "collocations": [
+            "plaça major"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "barri",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "街区；城区；社区",
+          "examples": [
+            {
+              "ca": "Aquest barri té molts comerços.",
+              "zh": "这个街区有很多商店。"
+            }
+          ],
+          "collocations": [
+            "barri antic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "forn",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "面包店；烤炉",
+          "examples": [
+            {
+              "ca": "Compro el pa al forn de la cantonada.",
+              "zh": "我在街角的面包店买面包。"
+            }
+          ],
+          "collocations": [
+            "forn de pa"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "farmàcia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "药店；药房",
+          "examples": [
+            {
+              "ca": "Hi ha una farmàcia oberta a prop?",
+              "zh": "附近有营业的药店吗？"
+            }
+          ],
+          "collocations": [
+            "farmàcia de guàrdia"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "estació",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "车站；站；季节",
+          "examples": [
+            {
+              "ca": "L'estació de Sants és molt gran.",
+              "zh": "桑茨车站很大。"
+            }
+          ],
+          "collocations": [
+            "estació de tren"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "parada",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "站（公交/地铁等）；停顿",
+          "examples": [
+            {
+              "ca": "Baixem a la pròxima parada.",
+              "zh": "我们在下一站下车。"
+            }
+          ],
+          "collocations": [
+            "parada d'autobús"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "bitllet",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "车票；票据",
+          "examples": [
+            {
+              "ca": "He comprat un bitllet d'anada i tornada.",
+              "zh": "我买了一张往返票。"
+            }
+          ],
+          "collocations": [
+            "bitllet de tren"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "horari",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "时间表；营业/运行时间",
+          "examples": [
+            {
+              "ca": "On puc consultar els horaris?",
+              "zh": "我在哪里可以查询时刻表？"
+            }
+          ],
+          "collocations": [
+            "horari d'obertura"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "retard",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "延误；迟到",
+          "examples": [
+            {
+              "ca": "El tren porta vint minuts de retard.",
+              "zh": "火车晚点二十分钟。"
+            }
+          ],
+          "collocations": [
+            "anar amb retard"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "allotjament",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "住宿；住处",
+          "examples": [
+            {
+              "ca": "Busquem allotjament al centre.",
+              "zh": "我们在市中心找住宿。"
+            }
+          ],
+          "collocations": [
+            "allotjament turístic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "habitació",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "房间；卧室",
+          "examples": [
+            {
+              "ca": "L'habitació té balcó.",
+              "zh": "房间有阳台。"
+            }
+          ],
+          "collocations": [
+            "habitació doble"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "reserva",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "预订；预约；保留",
+          "examples": [
+            {
+              "ca": "Tinc una reserva per a dues persones.",
+              "zh": "我有一个两人预订。"
+            }
+          ],
+          "collocations": [
+            "fer una reserva"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "taula",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "桌子；餐桌；表格",
+          "examples": [
+            {
+              "ca": "Ens podeu portar la carta a la taula?",
+              "zh": "可以把菜单拿到我们桌上吗？"
+            }
+          ],
+          "collocations": [
+            "taula per a dues persones"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "compte",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "账单；账户；注意",
+          "examples": [
+            {
+              "ca": "El compte, si us plau.",
+              "zh": "请结账。"
+            }
+          ],
+          "collocations": [
+            "demanar el compte",
+            "compte bancari"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "esmorzar",
+      "pos": "名词/动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "早餐；吃早餐",
+          "examples": [
+            {
+              "ca": "Esmorzo a casa cada matí.",
+              "zh": "我每天早上在家吃早餐。"
+            }
+          ],
+          "collocations": [
+            "esmorzar de forquilla"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dinar",
+      "pos": "名词/动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "午餐；吃午饭",
+          "examples": [
+            {
+              "ca": "Dinem cap a les dues.",
+              "zh": "我们大约两点吃午饭。"
+            }
+          ],
+          "collocations": [
+            "hora de dinar"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sopar",
+      "pos": "名词/动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "晚餐；吃晚饭",
+          "examples": [
+            {
+              "ca": "Avui sopem d'hora.",
+              "zh": "我们今天早点吃晚饭。"
+            }
+          ],
+          "collocations": [
+            "anar a sopar"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "marisc",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "海鲜；贝类和甲壳类",
+          "examples": [
+            {
+              "ca": "Aquest restaurant és conegut pel marisc.",
+              "zh": "这家餐厅以海鲜闻名。"
+            }
+          ],
+          "collocations": [
+            "mariscada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "verdura",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "蔬菜",
+          "examples": [
+            {
+              "ca": "Menjo verdura cada dia.",
+              "zh": "我每天吃蔬菜。"
+            }
+          ],
+          "collocations": [
+            "verdura de temporada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "fruita",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "水果",
+          "examples": [
+            {
+              "ca": "Al mercat hi ha fruita de temporada.",
+              "zh": "市场上有时令水果。"
+            }
+          ],
+          "collocations": [
+            "fruita fresca"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "oli",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "油；橄榄油",
+          "examples": [
+            {
+              "ca": "Amanim l'amanida amb oli d'oliva.",
+              "zh": "我们用橄榄油拌沙拉。"
+            }
+          ],
+          "collocations": [
+            "oli d'oliva verge extra"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "iogurt",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "酸奶",
+          "examples": [
+            {
+              "ca": "Aquest iogurt no porta sucre afegit.",
+              "zh": "这款酸奶没有添加糖。"
+            }
+          ],
+          "collocations": [
+            "iogurt natural"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ou",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "鸡蛋",
+          "examples": [
+            {
+              "ca": "Per esmorzar menjo un ou dur.",
+              "zh": "我早餐吃一个水煮蛋。"
+            }
+          ],
+          "collocations": [
+            "ou dur",
+            "ou ferrat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "arròs",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "米；米饭",
+          "examples": [
+            {
+              "ca": "Avui faré arròs amb verdures.",
+              "zh": "今天我要做蔬菜饭。"
+            }
+          ],
+          "collocations": [
+            "arròs blanc",
+            "arròs integral"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sopa",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "汤",
+          "examples": [
+            {
+              "ca": "A l'hivern m'agrada la sopa calenta.",
+              "zh": "冬天我喜欢喝热汤。"
+            }
+          ],
+          "collocations": [
+            "sopa de peix"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "amanida",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "沙拉",
+          "examples": [
+            {
+              "ca": "Hem demanat una amanida per compartir.",
+              "zh": "我们点了一份沙拉一起吃。"
+            }
+          ],
+          "collocations": [
+            "amanida verda"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "assaig",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "排练；彩排；论文/文章",
+          "examples": [
+            {
+              "ca": "L'orquestra té assaig aquesta tarda.",
+              "zh": "乐团今天下午排练。"
+            }
+          ],
+          "collocations": [
+            "assaig general"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "orquestra",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "管弦乐团",
+          "examples": [
+            {
+              "ca": "L'orquestra ha interpretat una simfonia de Beethoven.",
+              "zh": "乐团演奏了一部贝多芬交响曲。"
+            }
+          ],
+          "collocations": [
+            "orquestra simfònica"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "compositor",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "作曲家",
+          "examples": [
+            {
+              "ca": "Bach és un compositor del barroc.",
+              "zh": "巴赫是一位巴洛克时期的作曲家。"
+            }
+          ],
+          "collocations": [
+            "compositor català"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "partitura",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "乐谱",
+          "examples": [
+            {
+              "ca": "El músic estudia la partitura abans de l'assaig.",
+              "zh": "音乐家在排练前研究乐谱。"
+            }
+          ],
+          "collocations": [
+            "llegir una partitura"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "exposició",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "展览；陈列；说明",
+          "examples": [
+            {
+              "ca": "L'exposició obre fins a les vuit.",
+              "zh": "展览开放到八点。"
+            }
+          ],
+          "collocations": [
+            "exposició temporal"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "museu",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "博物馆",
+          "examples": [
+            {
+              "ca": "El museu tanca els dilluns.",
+              "zh": "博物馆周一闭馆。"
+            }
+          ],
+          "collocations": [
+            "museu d'art"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "entrada",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "入口；门票；入场",
+          "examples": [
+            {
+              "ca": "L'entrada al museu és gratuïta.",
+              "zh": "博物馆免费入场。"
+            }
+          ],
+          "collocations": [
+            "comprar una entrada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "obra",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "作品；工程；戏剧",
+          "examples": [
+            {
+              "ca": "Aquesta obra és del segle XIX.",
+              "zh": "这件作品创作于十九世纪。"
+            }
+          ],
+          "collocations": [
+            "obra d'art",
+            "obra de teatre"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "escenari",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "舞台；场景",
+          "examples": [
+            {
+              "ca": "Els músics ja són a l'escenari.",
+              "zh": "音乐家们已经上台了。"
+            }
+          ],
+          "collocations": [
+            "pujar a l'escenari"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "novel·la",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "小说",
+          "examples": [
+            {
+              "ca": "Estic llegint una novel·la policíaca.",
+              "zh": "我正在读一本侦探小说。"
+            }
+          ],
+          "collocations": [
+            "novel·la històrica"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "notícia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "新闻；消息",
+          "examples": [
+            {
+              "ca": "He llegit una notícia interessant.",
+              "zh": "我读到一条有趣的新闻。"
+            }
+          ],
+          "collocations": [
+            "notícies d'avui"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "govern",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "政府；治理",
+          "examples": [
+            {
+              "ca": "El govern ha anunciat noves mesures.",
+              "zh": "政府宣布了新措施。"
+            }
+          ],
+          "collocations": [
+            "govern central",
+            "govern municipal"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "eleccions",
+      "pos": "名词 · 阴性复数",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "选举",
+          "examples": [
+            {
+              "ca": "Les eleccions municipals seran a la primavera.",
+              "zh": "市政选举将在春季举行。"
+            }
+          ],
+          "collocations": [
+            "convocar eleccions"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "llei",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "法律；法规",
+          "examples": [
+            {
+              "ca": "La nova llei entrarà en vigor al gener.",
+              "zh": "新法律将于一月生效。"
+            }
+          ],
+          "collocations": [
+            "complir la llei"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dret",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "权利；法律；右边",
+          "examples": [
+            {
+              "ca": "Tothom té dret a l'educació.",
+              "zh": "人人都有受教育的权利。"
+            }
+          ],
+          "collocations": [
+            "drets humans",
+            "dret civil"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "habitatge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "住房；住宅",
+          "examples": [
+            {
+              "ca": "L'accés a l'habitatge és un tema important.",
+              "zh": "住房可及性是一个重要议题。"
+            }
+          ],
+          "collocations": [
+            "preu de l'habitatge"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "lloguer",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "租金；租赁",
+          "examples": [
+            {
+              "ca": "El lloguer ha pujat aquest any.",
+              "zh": "今年租金上涨了。"
+            }
+          ],
+          "collocations": [
+            "contracte de lloguer"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "factura",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "发票；账单",
+          "examples": [
+            {
+              "ca": "Em pots enviar la factura per correu?",
+              "zh": "你能把发票通过邮件发给我吗？"
+            }
+          ],
+          "collocations": [
+            "pagar una factura"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cita",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "预约；约会；引用",
+          "examples": [
+            {
+              "ca": "Tinc una cita al metge demà.",
+              "zh": "我明天有医生预约。"
+            }
+          ],
+          "collocations": [
+            "demanar cita prèvia"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "tràmit",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "手续；行政程序",
+          "examples": [
+            {
+              "ca": "Aquest tràmit es pot fer en línia.",
+              "zh": "这项手续可以在线办理。"
+            }
+          ],
+          "collocations": [
+            "fer un tràmit"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "document",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "文件；证件",
+          "examples": [
+            {
+              "ca": "Cal presentar un document d'identitat.",
+              "zh": "需要出示身份证件。"
+            }
+          ],
+          "collocations": [
+            "document oficial"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sol·licitud",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "申请；申请表",
+          "examples": [
+            {
+              "ca": "He presentat la sol·licitud electrònicament.",
+              "zh": "我已经在线提交申请。"
+            }
+          ],
+          "collocations": [
+            "presentar una sol·licitud"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "salut",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "健康；卫生",
+          "examples": [
+            {
+              "ca": "La salut és el més important.",
+              "zh": "健康是最重要的。"
+            }
+          ],
+          "collocations": [
+            "sistema de salut"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "metge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "医生",
+          "examples": [
+            {
+              "ca": "Demà tinc visita amb el metge.",
+              "zh": "我明天要去看医生。"
+            }
+          ],
+          "collocations": [
+            "metge de capçalera"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "símptoma",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "症状",
+          "examples": [
+            {
+              "ca": "La tos és un símptoma freqüent del refredat.",
+              "zh": "咳嗽是感冒常见的症状。"
+            }
+          ],
+          "collocations": [
+            "tenir símptomes"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "refredat",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "感冒；着凉",
+          "examples": [
+            {
+              "ca": "Crec que m'he refredat.",
+              "zh": "我觉得我感冒了。"
+            }
+          ],
+          "collocations": [
+            "tenir un refredat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "mal de cap",
+      "pos": "名词短语 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "头痛",
+          "examples": [
+            {
+              "ca": "Avui tinc mal de cap.",
+              "zh": "我今天头痛。"
+            }
+          ],
+          "collocations": [
+            "tenir mal de cap"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cansament",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "疲劳；疲倦",
+          "examples": [
+            {
+              "ca": "El cansament se m'acumula al final de la setmana.",
+              "zh": "到周末我会感到疲劳累积。"
+            }
+          ],
+          "collocations": [
+            "sensació de cansament"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "inflor",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "肿胀；膨胀",
+          "examples": [
+            {
+              "ca": "La inflor ha disminuït una mica.",
+              "zh": "肿胀稍微减轻了。"
+            }
+          ],
+          "collocations": [
+            "reduir la inflor"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cuidar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "照顾；护理；爱惜",
+          "examples": [
+            {
+              "ca": "Cal cuidar la salut cada dia.",
+              "zh": "每天都要照顾好健康。"
+            }
+          ],
+          "collocations": [
+            "cuidar-se",
+            "cuidar algú"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "cuidat",
+        "gerund": "cuidant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "millorar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "改善；好转；提高",
+          "examples": [
+            {
+              "ca": "La situació ha començat a millorar.",
+              "zh": "情况开始好转。"
+            }
+          ],
+          "collocations": [
+            "millorar la salut"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "millorat",
+        "gerund": "millorant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "empitjorar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "恶化；变得更糟",
+          "examples": [
+            {
+              "ca": "El dolor empitjora al vespre.",
+              "zh": "疼痛在晚上加重。"
+            }
+          ],
+          "collocations": [
+            "empitjorar de cop"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "evitar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "避免；防止",
+          "examples": [
+            {
+              "ca": "Intento evitar els aliments massa salats.",
+              "zh": "我尽量避免太咸的食物。"
+            }
+          ],
+          "collocations": [
+            "evitar el trànsit"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "evitat",
+        "gerund": "evitant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "augmentar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "增加；上升",
+          "examples": [
+            {
+              "ca": "El preu ha augmentat un cinc per cent.",
+              "zh": "价格上涨了百分之五。"
+            }
+          ],
+          "collocations": [
+            "augmentar de preu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "augmentat",
+        "gerund": "augmentant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "disminuir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "减少；下降",
+          "examples": [
+            {
+              "ca": "La temperatura disminuirà demà.",
+              "zh": "明天气温会下降。"
+            }
+          ],
+          "collocations": [
+            "disminuir la velocitat"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "disminuït",
+        "gerund": "disminuint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "créixer",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "成长；增长；生长",
+          "examples": [
+            {
+              "ca": "La ciutat continua creixent.",
+              "zh": "这座城市仍在发展。"
+            }
+          ],
+          "collocations": [
+            "créixer ràpidament"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "crescut",
+        "gerund": "creixent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "canvi",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "变化；零钱；更换",
+          "examples": [
+            {
+              "ca": "Hi ha hagut un canvi de programa.",
+              "zh": "节目安排有了变化。"
+            }
+          ],
+          "collocations": [
+            "canvi climàtic",
+            "canvi de moneda"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "motiu",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "原因；理由；动机",
+          "examples": [
+            {
+              "ca": "No sé quin és el motiu del retard.",
+              "zh": "我不知道延误的原因是什么。"
+            }
+          ],
+          "collocations": [
+            "per aquest motiu"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "resultat",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "结果；成绩",
+          "examples": [
+            {
+              "ca": "El resultat de la prova arribarà demà.",
+              "zh": "检查结果明天会出来。"
+            }
+          ],
+          "collocations": [
+            "bon resultat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "diferència",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "差异；区别",
+          "examples": [
+            {
+              "ca": "Quina diferència hi ha entre aquestes dues paraules?",
+              "zh": "这两个词有什么区别？"
+            }
+          ],
+          "collocations": [
+            "fer la diferència"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "avantatge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "优势；好处",
+          "examples": [
+            {
+              "ca": "Un avantatge de viure aquí és el transport públic.",
+              "zh": "住在这里的一个好处是公共交通便利。"
+            }
+          ],
+          "collocations": [
+            "tenir avantatges"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "inconvenient",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "缺点；不便；障碍",
+          "examples": [
+            {
+              "ca": "L'únic inconvenient és el preu.",
+              "zh": "唯一的缺点是价格。"
+            }
+          ],
+          "collocations": [
+            "cap inconvenient"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "experiència",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "经历；经验；体验",
+          "examples": [
+            {
+              "ca": "Va ser una experiència molt interessant.",
+              "zh": "那是一次非常有趣的经历。"
+            }
+          ],
+          "collocations": [
+            "tenir experiència"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "paisatge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "风景；景观",
+          "examples": [
+            {
+              "ca": "Des del tren es veu un paisatge preciós.",
+              "zh": "从火车上可以看到美丽的风景。"
+            }
+          ],
+          "collocations": [
+            "paisatge de muntanya"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "muntanya",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "山；山区",
+          "examples": [
+            {
+              "ca": "A l'hivern anem a la muntanya.",
+              "zh": "冬天我们去山区。"
+            }
+          ],
+          "collocations": [
+            "alta muntanya"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "platja",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "海滩",
+          "examples": [
+            {
+              "ca": "Aquesta platja és molt tranquil·la al matí.",
+              "zh": "这片海滩早上很安静。"
+            }
+          ],
+          "collocations": [
+            "anar a la platja"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "costa",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "海岸；斜坡；代价",
+          "examples": [
+            {
+              "ca": "Viatgem per la costa mediterrània.",
+              "zh": "我们沿着地中海海岸旅行。"
+            }
+          ],
+          "collocations": [
+            "costa mediterrània"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "illa",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "岛屿",
+          "examples": [
+            {
+              "ca": "Menorca és una illa de les Balears.",
+              "zh": "梅诺卡是巴利阿里群岛中的一座岛。"
+            }
+          ],
+          "collocations": [
+            "illa mediterrània"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "camí",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "道路；路径；方式",
+          "examples": [
+            {
+              "ca": "Aquest camí porta fins al poble.",
+              "zh": "这条路通往村庄。"
+            }
+          ],
+          "collocations": [
+            "camí de muntanya"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pluja",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "雨；降雨",
+          "examples": [
+            {
+              "ca": "La pluja començarà aquesta tarda.",
+              "zh": "今天下午会开始下雨。"
+            }
+          ],
+          "collocations": [
+            "paraigua per a la pluja"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "vent",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "风",
+          "examples": [
+            {
+              "ca": "Avui fa molt de vent.",
+              "zh": "今天风很大。"
+            }
+          ],
+          "collocations": [
+            "vent fort"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "núvol",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "云；云朵",
+          "examples": [
+            {
+              "ca": "El cel és ple de núvols.",
+              "zh": "天空布满了云。"
+            }
+          ],
+          "collocations": [
+            "cel ennuvolat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "temperatura",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "温度；气温",
+          "examples": [
+            {
+              "ca": "La temperatura màxima serà de vint graus.",
+              "zh": "最高气温将达到二十度。"
+            }
+          ],
+          "collocations": [
+            "temperatura mínima"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "primavera",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "春天",
+          "examples": [
+            {
+              "ca": "A la primavera floreixen els arbres.",
+              "zh": "春天树木开花。"
+            }
+          ],
+          "collocations": [
+            "a la primavera"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "estiu",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "夏天",
+          "examples": [
+            {
+              "ca": "A l'estiu els dies són més llargs.",
+              "zh": "夏天白昼更长。"
+            }
+          ],
+          "collocations": [
+            "vacances d'estiu"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "tardor",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "秋天",
+          "examples": [
+            {
+              "ca": "A la tardor les fulles canvien de color.",
+              "zh": "秋天树叶会变色。"
+            }
+          ],
+          "collocations": [
+            "a la tardor"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "hivern",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "冬天",
+          "examples": [
+            {
+              "ca": "A l'hivern es fa fosc més aviat.",
+              "zh": "冬天天黑得更早。"
+            }
+          ],
+          "collocations": [
+            "ple hivern"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "migdia",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "中午；正午",
+          "examples": [
+            {
+              "ca": "Ens trobem al migdia.",
+              "zh": "我们中午见。"
+            }
+          ],
+          "collocations": [
+            "cap al migdia"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "vespre",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "傍晚；晚上（入夜前后）",
+          "examples": [
+            {
+              "ca": "Al vespre m'agrada llegir.",
+              "zh": "傍晚我喜欢阅读。"
+            }
+          ],
+          "collocations": [
+            "aquest vespre"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "mes",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "月份；月",
+          "examples": [
+            {
+              "ca": "Aquest mes tenim moltes activitats.",
+              "zh": "这个月我们有很多活动。"
+            }
+          ],
+          "collocations": [
+            "a finals de mes"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "vegada",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "次；回",
+          "examples": [
+            {
+              "ca": "És la primera vegada que vinc aquí.",
+              "zh": "这是我第一次来这里。"
+            }
+          ],
+          "collocations": [
+            "una altra vegada",
+            "de vegades"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "persona",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "人；个人",
+          "examples": [
+            {
+              "ca": "Hi havia moltes persones al concert.",
+              "zh": "音乐会上有很多人。"
+            }
+          ],
+          "collocations": [
+            "persona gran"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "gent",
+      "pos": "名词 · 阴性集合名词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "人们；大家",
+          "examples": [
+            {
+              "ca": "Hi havia molta gent al mercat.",
+              "zh": "市场上有很多人。"
+            }
+          ],
+          "collocations": [
+            "molta gent"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "veí",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "邻居",
+          "examples": [
+            {
+              "ca": "El meu veí és molt amable.",
+              "zh": "我的邻居很友善。"
+            }
+          ],
+          "collocations": [
+            "veïns del barri"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "amistat",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "友谊；友情",
+          "examples": [
+            {
+              "ca": "La seva amistat dura des de fa anys.",
+              "zh": "他们的友谊已经持续多年。"
+            }
+          ],
+          "collocations": [
+            "fer amistat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "parella",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "伴侣；一对；情侣",
+          "examples": [
+            {
+              "ca": "La parella ha arribat puntualment.",
+              "zh": "这对伴侣准时到了。"
+            }
+          ],
+          "collocations": [
+            "anar en parella"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "diari",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "日报；日记",
+          "examples": [
+            {
+              "ca": "Llegeixo el diari cada matí.",
+              "zh": "我每天早上读报纸。"
+            }
+          ],
+          "collocations": [
+            "diari digital"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "clau",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "钥匙；关键；音调",
+          "examples": [
+            {
+              "ca": "No trobo la clau de casa.",
+              "zh": "我找不到家门钥匙。"
+            }
+          ],
+          "collocations": [
+            "clau de casa"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "bossa",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "包；袋子",
+          "examples": [
+            {
+              "ca": "He deixat la cartera a la bossa.",
+              "zh": "我把钱包放在包里了。"
+            }
+          ],
+          "collocations": [
+            "bossa de mà",
+            "bossa de compra"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cartera",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "钱包；公文包",
+          "examples": [
+            {
+              "ca": "Porto la cartera a la motxilla.",
+              "zh": "我把钱包放在背包里了。"
+            }
+          ],
+          "collocations": [
+            "cartera de pell"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "motxilla",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "背包",
+          "examples": [
+            {
+              "ca": "La motxilla pesa massa.",
+              "zh": "背包太重了。"
+            }
+          ],
+          "collocations": [
+            "motxilla de muntanya"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "paraigua",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "雨伞",
+          "examples": [
+            {
+              "ca": "Agafa el paraigua, que plourà.",
+              "zh": "带上雨伞，要下雨了。"
+            }
+          ],
+          "collocations": [
+            "paraigua plegable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "finestra",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "窗户",
+          "examples": [
+            {
+              "ca": "Obre una mica la finestra.",
+              "zh": "把窗户稍微打开一点。"
+            }
+          ],
+          "collocations": [
+            "finestra oberta"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "porta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "门；入口",
+          "examples": [
+            {
+              "ca": "Truca abans d'obrir la porta.",
+              "zh": "开门前先敲门。"
+            }
+          ],
+          "collocations": [
+            "porta d'entrada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "escala",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "楼梯；梯子；比例尺",
+          "examples": [
+            {
+              "ca": "Visc al tercer pis i només hi ha escala.",
+              "zh": "我住三楼，那里只有楼梯。"
+            }
+          ],
+          "collocations": [
+            "pujar l'escala"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ascensor",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "电梯",
+          "examples": [
+            {
+              "ca": "L'ascensor no funciona.",
+              "zh": "电梯坏了。"
+            }
+          ],
+          "collocations": [
+            "agafar l'ascensor"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cuina",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "厨房；烹饪方式",
+          "examples": [
+            {
+              "ca": "La cuina és petita però lluminosa.",
+              "zh": "厨房虽小但很明亮。"
+            }
+          ],
+          "collocations": [
+            "cuina mediterrània"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "bany",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "浴室；洗澡",
+          "examples": [
+            {
+              "ca": "El bany és al costat de l'habitació.",
+              "zh": "浴室在房间旁边。"
+            }
+          ],
+          "collocations": [
+            "anar al bany"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "llit",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "床",
+          "examples": [
+            {
+              "ca": "Avui me n'aniré al llit d'hora.",
+              "zh": "我今天会早点上床睡觉。"
+            }
+          ],
+          "collocations": [
+            "fer el llit"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sofà",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "沙发",
+          "examples": [
+            {
+              "ca": "M'agrada llegir al sofà.",
+              "zh": "我喜欢坐在沙发上阅读。"
+            }
+          ],
+          "collocations": [
+            "sofà llit"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "llum",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "光；灯；电灯",
+          "examples": [
+            {
+              "ca": "Apaga el llum abans de sortir.",
+              "zh": "出门前关灯。"
+            }
+          ],
+          "collocations": [
+            "llum natural",
+            "tall de llum"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "nevera",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "冰箱",
+          "examples": [
+            {
+              "ca": "La llet és a la nevera.",
+              "zh": "牛奶在冰箱里。"
+            }
+          ],
+          "collocations": [
+            "posar a la nevera"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ordinador",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "电脑",
+          "examples": [
+            {
+              "ca": "Treballo amb l'ordinador cada dia.",
+              "zh": "我每天用电脑工作。"
+            }
+          ],
+          "collocations": [
+            "ordinador portàtil"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "mòbil",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "手机；移动的",
+          "examples": [
+            {
+              "ca": "M'he deixat el mòbil a casa.",
+              "zh": "我把手机忘在家里了。"
+            }
+          ],
+          "collocations": [
+            "telèfon mòbil"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pantalla",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "屏幕；屏风",
+          "examples": [
+            {
+              "ca": "La pantalla del mòbil és massa petita.",
+              "zh": "手机屏幕太小了。"
+            }
+          ],
+          "collocations": [
+            "pantalla tàctil"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "contrasenya",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "密码",
+          "examples": [
+            {
+              "ca": "He oblidat la contrasenya del compte.",
+              "zh": "我忘记了账户密码。"
+            }
+          ],
+          "collocations": [
+            "canviar la contrasenya"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "xarxa",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "网络；网；网络系统",
+          "examples": [
+            {
+              "ca": "Avui la xarxa funciona molt lentament.",
+              "zh": "今天网络运行得很慢。"
+            }
+          ],
+          "collocations": [
+            "xarxa social",
+            "xarxa wifi"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "missatge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "消息；信息；短信",
+          "examples": [
+            {
+              "ca": "T'he deixat un missatge.",
+              "zh": "我给你留了条消息。"
+            }
+          ],
+          "collocations": [
+            "missatge de text"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "correu",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "邮件；邮政；邮箱",
+          "examples": [
+            {
+              "ca": "T'envio el document per correu electrònic.",
+              "zh": "我通过电子邮件把文件发给你。"
+            }
+          ],
+          "collocations": [
+            "correu electrònic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "fotografia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "照片；摄影",
+          "examples": [
+            {
+              "ca": "Aquesta fotografia és de l'estiu passat.",
+              "zh": "这张照片是去年夏天拍的。"
+            }
+          ],
+          "collocations": [
+            "fer una fotografia"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "mapa",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "地图",
+          "examples": [
+            {
+              "ca": "Mira el mapa abans de sortir.",
+              "zh": "出门前看看地图。"
+            }
+          ],
+          "collocations": [
+            "mapa de la ciutat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "adreça",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "地址；网址；称呼",
+          "examples": [
+            {
+              "ca": "Em pots enviar l'adreça exacta?",
+              "zh": "你能把准确地址发给我吗？"
+            }
+          ],
+          "collocations": [
+            "adreça postal",
+            "adreça electrònica"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "lloc",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "地方；位置；职位",
+          "examples": [
+            {
+              "ca": "És un lloc molt agradable.",
+              "zh": "这是个很舒服的地方。"
+            }
+          ],
+          "collocations": [
+            "lloc de treball"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "zona",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "区域；地带",
+          "examples": [
+            {
+              "ca": "És una zona molt ben comunicada.",
+              "zh": "这片区域交通很方便。"
+            }
+          ],
+          "collocations": [
+            "zona verda"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "centre",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "中心；市中心；机构",
+          "examples": [
+            {
+              "ca": "Treballo al centre de la ciutat.",
+              "zh": "我在市中心工作。"
+            }
+          ],
+          "collocations": [
+            "centre històric"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "servei",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "服务；公共服务",
+          "examples": [
+            {
+              "ca": "El servei d'autobusos funciona tota la nit.",
+              "zh": "公交服务整夜运行。"
+            }
+          ],
+          "collocations": [
+            "servei públic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "descompte",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "折扣；减价",
+          "examples": [
+            {
+              "ca": "Hi ha descompte per a estudiants?",
+              "zh": "学生有折扣吗？"
+            }
+          ],
+          "collocations": [
+            "fer un descompte"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "qualitat",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "质量；品质",
+          "examples": [
+            {
+              "ca": "La qualitat del producte és bona.",
+              "zh": "产品质量很好。"
+            }
+          ],
+          "collocations": [
+            "bona qualitat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "roba",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "衣服；衣物；布料",
+          "examples": [
+            {
+              "ca": "He de rentar la roba blanca.",
+              "zh": "我得洗白色衣服。"
+            }
+          ],
+          "collocations": [
+            "botiga de roba"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sabata",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "鞋；一只鞋",
+          "examples": [
+            {
+              "ca": "Aquestes sabates són massa petites.",
+              "zh": "这双鞋太小了。"
+            }
+          ],
+          "collocations": [
+            "sabates còmodes"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "jaqueta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "夹克；外套",
+          "examples": [
+            {
+              "ca": "Agafa una jaqueta, que refresca.",
+              "zh": "带件外套，天气转凉了。"
+            }
+          ],
+          "collocations": [
+            "jaqueta impermeable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "abric",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "大衣；外套",
+          "examples": [
+            {
+              "ca": "A l'hivern porto un abric llarg.",
+              "zh": "冬天我穿长大衣。"
+            }
+          ],
+          "collocations": [
+            "abric de llana"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cotó",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "棉；棉花",
+          "examples": [
+            {
+              "ca": "Aquesta samarreta és de cotó.",
+              "zh": "这件T恤是棉质的。"
+            }
+          ],
+          "collocations": [
+            "cotó orgànic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pell",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "皮肤；皮革；毛皮",
+          "examples": [
+            {
+              "ca": "A l'hivern tinc la pell seca.",
+              "zh": "冬天我的皮肤很干。"
+            }
+          ],
+          "collocations": [
+            "pell sensible"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cabell",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "头发",
+          "examples": [
+            {
+              "ca": "Tinc el cabell força fi.",
+              "zh": "我的头发比较细软。"
+            }
+          ],
+          "collocations": [
+            "cabell llarg",
+            "cabells blancs"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cara",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "脸；面孔；表面",
+          "examples": [
+            {
+              "ca": "Es renta la cara al matí.",
+              "zh": "他/她早上洗脸。"
+            }
+          ],
+          "collocations": [
+            "cara rodona"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ull",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "眼睛",
+          "examples": [
+            {
+              "ca": "Em fa mal l'ull dret.",
+              "zh": "我右眼疼。"
+            }
+          ],
+          "collocations": [
+            "obrir els ulls"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "nas",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "鼻子",
+          "examples": [
+            {
+              "ca": "Tinc el nas tapat.",
+              "zh": "我鼻塞。"
+            }
+          ],
+          "collocations": [
+            "mocar-se el nas"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "boca",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "嘴；口",
+          "examples": [
+            {
+              "ca": "Obre la boca, si us plau.",
+              "zh": "请张开嘴。"
+            }
+          ],
+          "collocations": [
+            "boca tancada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "coll",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "脖子；领口",
+          "examples": [
+            {
+              "ca": "Em fa mal el coll.",
+              "zh": "我脖子疼。"
+            }
+          ],
+          "collocations": [
+            "mal de coll"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "esquena",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "背部；后背",
+          "examples": [
+            {
+              "ca": "Em fa mal l'esquena després de treballar.",
+              "zh": "工作后我背疼。"
+            }
+          ],
+          "collocations": [
+            "mal d'esquena"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "braç",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "手臂",
+          "examples": [
+            {
+              "ca": "Porta la bossa a l'altre braç.",
+              "zh": "把包换到另一只手臂上。"
+            }
+          ],
+          "collocations": [
+            "braç dret"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cama",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "腿；床腿",
+          "examples": [
+            {
+              "ca": "Tinc les cames cansades.",
+              "zh": "我的腿累了。"
+            }
+          ],
+          "collocations": [
+            "cama esquerra"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "peu",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "脚；英尺",
+          "examples": [
+            {
+              "ca": "M'he torçat el peu.",
+              "zh": "我扭到脚了。"
+            }
+          ],
+          "collocations": [
+            "peu dret",
+            "a peu"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "mà",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "手",
+          "examples": [
+            {
+              "ca": "Renta't les mans abans de menjar.",
+              "zh": "吃饭前洗手。"
+            }
+          ],
+          "collocations": [
+            "donar la mà"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dit",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "手指；脚趾",
+          "examples": [
+            {
+              "ca": "M'he fet mal al dit.",
+              "zh": "我弄伤了手指。"
+            }
+          ],
+          "collocations": [
+            "dit gros"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cor",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "心脏；心",
+          "examples": [
+            {
+              "ca": "El cor batega més de pressa quan correm.",
+              "zh": "跑步时心跳会加快。"
+            }
+          ],
+          "collocations": [
+            "batec del cor"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "estómac",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "胃",
+          "examples": [
+            {
+              "ca": "Tinc l'estómac una mica delicat.",
+              "zh": "我的胃有点敏感。"
+            }
+          ],
+          "collocations": [
+            "mal d'estómac"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "gola",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "喉咙",
+          "examples": [
+            {
+              "ca": "Em fa mal la gola quan empasso.",
+              "zh": "我吞咽时喉咙疼。"
+            }
+          ],
+          "collocations": [
+            "mal de gola"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "febre",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "发烧；发热",
+          "examples": [
+            {
+              "ca": "No tinc febre, només una mica de tos.",
+              "zh": "我没有发烧，只是有点咳嗽。"
+            }
+          ],
+          "collocations": [
+            "tenir febre"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "tos",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "咳嗽",
+          "examples": [
+            {
+              "ca": "La tos no em deixa dormir.",
+              "zh": "咳嗽让我睡不着。"
+            }
+          ],
+          "collocations": [
+            "tos seca"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dolor",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "疼痛；痛苦",
+          "examples": [
+            {
+              "ca": "El dolor ha desaparegut.",
+              "zh": "疼痛已经消失了。"
+            }
+          ],
+          "collocations": [
+            "tenir dolor"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "medicament",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "药物；药品",
+          "examples": [
+            {
+              "ca": "Pren el medicament després de menjar.",
+              "zh": "饭后服药。"
+            }
+          ],
+          "collocations": [
+            "prendre un medicament"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "recepta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "处方；食谱；配方",
+          "examples": [
+            {
+              "ca": "El metge m'ha fet una recepta.",
+              "zh": "医生给我开了处方。"
+            }
+          ],
+          "collocations": [
+            "recepta mèdica",
+            "recepta de cuina"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "anàlisi",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "分析；化验；检验",
+          "examples": [
+            {
+              "ca": "Demà em faré una anàlisi de sang.",
+              "zh": "我明天要做血液检查。"
+            }
+          ],
+          "collocations": [
+            "anàlisi de sang"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "assegurança",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "保险",
+          "examples": [
+            {
+              "ca": "Tinc una assegurança mèdica privada.",
+              "zh": "我有私人医疗保险。"
+            }
+          ],
+          "collocations": [
+            "assegurança de salut"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "esport",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "运动；体育",
+          "examples": [
+            {
+              "ca": "Fer esport regularment és saludable.",
+              "zh": "定期运动有益健康。"
+            }
+          ],
+          "collocations": [
+            "practicar esport"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "passeig",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "散步；步行；林荫道",
+          "examples": [
+            {
+              "ca": "Després de dinar fem un passeig.",
+              "zh": "午饭后我们散散步。"
+            }
+          ],
+          "collocations": [
+            "fer un passeig"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "natació",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "游泳；游泳运动",
+          "examples": [
+            {
+              "ca": "La natació és un esport complet.",
+              "zh": "游泳是一项全面的运动。"
+            }
+          ],
+          "collocations": [
+            "piscina de natació"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "força",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "力量；力气；相当程度",
+          "examples": [
+            {
+              "ca": "No tinc prou força per obrir-ho.",
+              "zh": "我没有足够力气把它打开。"
+            }
+          ],
+          "collocations": [
+            "fer força"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "energia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "能量；精力",
+          "examples": [
+            {
+              "ca": "Avui tinc poca energia.",
+              "zh": "我今天精力不太充沛。"
+            }
+          ],
+          "collocations": [
+            "energia renovable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "hàbit",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "习惯",
+          "examples": [
+            {
+              "ca": "Llegir abans de dormir és un bon hàbit.",
+              "zh": "睡前阅读是个好习惯。"
+            }
+          ],
+          "collocations": [
+            "hàbits saludables"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "costum",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "习惯；风俗",
+          "examples": [
+            {
+              "ca": "És costum sopar tard a Espanya.",
+              "zh": "在西班牙晚吃晚饭是一种习惯。"
+            }
+          ],
+          "collocations": [
+            "tenir el costum de"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "objectiu",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "目标；目的；客观的",
+          "examples": [
+            {
+              "ca": "El meu objectiu és parlar amb més fluïdesa.",
+              "zh": "我的目标是更流利地说话。"
+            }
+          ],
+          "collocations": [
+            "assolir un objectiu"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "progrés",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "进步；进展",
+          "examples": [
+            {
+              "ca": "Has fet molts progressos en català.",
+              "zh": "你的加泰语进步很大。"
+            }
+          ],
+          "collocations": [
+            "fer progressos"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "error",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "错误；差错",
+          "examples": [
+            {
+              "ca": "Tothom pot cometre errors.",
+              "zh": "每个人都会犯错。"
+            }
+          ],
+          "collocations": [
+            "cometre un error"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "dubte",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "疑问；疑惑",
+          "examples": [
+            {
+              "ca": "Tinc un dubte sobre aquesta expressió.",
+              "zh": "我对这个表达有个疑问。"
+            }
+          ],
+          "collocations": [
+            "resoldre un dubte"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pregunta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "问题；提问",
+          "examples": [
+            {
+              "ca": "Puc fer-te una pregunta?",
+              "zh": "我可以问你一个问题吗？"
+            }
+          ],
+          "collocations": [
+            "fer una pregunta"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "resposta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "回答；答复",
+          "examples": [
+            {
+              "ca": "Encara espero la resposta.",
+              "zh": "我还在等答复。"
+            }
+          ],
+          "collocations": [
+            "donar una resposta"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "exemple",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "例子；示例",
+          "examples": [
+            {
+              "ca": "Em pots posar un exemple?",
+              "zh": "你能给我举个例子吗？"
+            }
+          ],
+          "collocations": [
+            "per exemple"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "expressió",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "表达；表情；措辞",
+          "examples": [
+            {
+              "ca": "Aquesta expressió és molt habitual.",
+              "zh": "这个表达很常见。"
+            }
+          ],
+          "collocations": [
+            "expressió col·loquial"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "paraula",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "词；单词；话语",
+          "examples": [
+            {
+              "ca": "No entenc aquesta paraula.",
+              "zh": "我不理解这个词。"
+            }
+          ],
+          "collocations": [
+            "joc de paraules"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "significat",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "含义；意思",
+          "examples": [
+            {
+              "ca": "Quin és el significat d'aquest verb?",
+              "zh": "这个动词是什么意思？"
+            }
+          ],
+          "collocations": [
+            "doble significat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pronúncia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "发音",
+          "examples": [
+            {
+              "ca": "La pronúncia d'aquesta paraula és difícil.",
+              "zh": "这个词的发音很难。"
+            }
+          ],
+          "collocations": [
+            "millorar la pronúncia"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "accent",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "口音；重音；符号",
+          "examples": [
+            {
+              "ca": "Té un accent de Barcelona.",
+              "zh": "他/她有巴塞罗那口音。"
+            }
+          ],
+          "collocations": [
+            "accent obert",
+            "accent tancat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "gramàtica",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "语法",
+          "examples": [
+            {
+              "ca": "Estudio gramàtica catalana.",
+              "zh": "我学习加泰罗尼亚语语法。"
+            }
+          ],
+          "collocations": [
+            "regla gramatical"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "vocabulari",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "词汇；词汇量",
+          "examples": [
+            {
+              "ca": "Vull ampliar el meu vocabulari.",
+              "zh": "我想扩大我的词汇量。"
+            }
+          ],
+          "collocations": [
+            "vocabulari bàsic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "traducció",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "翻译；译文",
+          "examples": [
+            {
+              "ca": "Aquesta traducció és molt natural.",
+              "zh": "这个译文很自然。"
+            }
+          ],
+          "collocations": [
+            "traducció literal"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "idioma",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "语言",
+          "examples": [
+            {
+              "ca": "El català és un idioma romànic.",
+              "zh": "加泰罗尼亚语是一种罗曼语族语言。"
+            }
+          ],
+          "collocations": [
+            "idioma matern"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "llenguatge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "语言；表达方式；编程语言",
+          "examples": [
+            {
+              "ca": "El llenguatge del text és clar.",
+              "zh": "这篇文章的语言很清晰。"
+            }
+          ],
+          "collocations": [
+            "llenguatge formal"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cultura",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "文化",
+          "examples": [
+            {
+              "ca": "La cultura catalana té una llarga història.",
+              "zh": "加泰罗尼亚文化历史悠久。"
+            }
+          ],
+          "collocations": [
+            "vida cultural"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "història",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "历史；故事",
+          "examples": [
+            {
+              "ca": "M'interessa la història de Barcelona.",
+              "zh": "我对巴塞罗那的历史感兴趣。"
+            }
+          ],
+          "collocations": [
+            "història contemporània"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "societat",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "社会；社团",
+          "examples": [
+            {
+              "ca": "La societat està canviant ràpidament.",
+              "zh": "社会正在快速变化。"
+            }
+          ],
+          "collocations": [
+            "societat civil"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "economia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "经济；节约",
+          "examples": [
+            {
+              "ca": "L'economia del país ha crescut.",
+              "zh": "这个国家的经济增长了。"
+            }
+          ],
+          "collocations": [
+            "economia europea"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "medi ambient",
+      "pos": "名词短语 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "环境；自然环境",
+          "examples": [
+            {
+              "ca": "Hem de protegir el medi ambient.",
+              "zh": "我们必须保护环境。"
+            }
+          ],
+          "collocations": [
+            "protecció del medi ambient"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "transport públic",
+      "pos": "名词短语 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "公共交通",
+          "examples": [
+            {
+              "ca": "El transport públic és molt útil a la ciutat.",
+              "zh": "公共交通在城市里很方便。"
+            }
+          ],
+          "collocations": [
+            "xarxa de transport públic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "metro",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "地铁",
+          "examples": [
+            {
+              "ca": "Agafem el metro fins a Sants.",
+              "zh": "我们乘地铁到桑茨。"
+            }
+          ],
+          "collocations": [
+            "línia de metro"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "autobús",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "公共汽车",
+          "examples": [
+            {
+              "ca": "L'autobús arriba d'aquí a cinc minuts.",
+              "zh": "公交车五分钟后到。"
+            }
+          ],
+          "collocations": [
+            "parada d'autobús"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "tren",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "火车；列车",
+          "examples": [
+            {
+              "ca": "Prefereixo viatjar en tren.",
+              "zh": "我更喜欢坐火车旅行。"
+            }
+          ],
+          "collocations": [
+            "tren d'alta velocitat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "avió",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "飞机",
+          "examples": [
+            {
+              "ca": "L'avió surt a les onze.",
+              "zh": "飞机十一点起飞。"
+            }
+          ],
+          "collocations": [
+            "bitllet d'avió"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "vaixell",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "船；轮船",
+          "examples": [
+            {
+              "ca": "Anirem a l'illa amb vaixell.",
+              "zh": "我们将乘船去岛上。"
+            }
+          ],
+          "collocations": [
+            "vaixell de passatgers"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "bicicleta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "自行车",
+          "examples": [
+            {
+              "ca": "Va a la feina amb bicicleta.",
+              "zh": "他/她骑自行车上班。"
+            }
+          ],
+          "collocations": [
+            "carril bici"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "cotxe",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "汽车",
+          "examples": [
+            {
+              "ca": "No tinc cotxe, sempre vaig en transport públic.",
+              "zh": "我没有汽车，一直乘公共交通。"
+            }
+          ],
+          "collocations": [
+            "cotxe de lloguer"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "trànsit",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "交通；车流；流量",
+          "examples": [
+            {
+              "ca": "Hi ha molt de trànsit al centre.",
+              "zh": "市中心车流量很大。"
+            }
+          ],
+          "collocations": [
+            "embús de trànsit"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "frontera",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "边境；边界",
+          "examples": [
+            {
+              "ca": "Hem travessat la frontera francesa.",
+              "zh": "我们越过了法国边境。"
+            }
+          ],
+          "collocations": [
+            "control de frontera"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "passaport",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "护照",
+          "examples": [
+            {
+              "ca": "No oblidis el passaport.",
+              "zh": "别忘了护照。"
+            }
+          ],
+          "collocations": [
+            "renovar el passaport"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "maleta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "行李箱",
+          "examples": [
+            {
+              "ca": "La maleta pesa massa.",
+              "zh": "行李箱太重了。"
+            }
+          ],
+          "collocations": [
+            "fer la maleta"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "equipatge",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "行李",
+          "examples": [
+            {
+              "ca": "L'equipatge de mà és gratuït.",
+              "zh": "手提行李免费。"
+            }
+          ],
+          "collocations": [
+            "facturar l'equipatge"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "guia",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "指南；导游；指导",
+          "examples": [
+            {
+              "ca": "Hem contractat una guia local.",
+              "zh": "我们请了一位当地导游。"
+            }
+          ],
+          "collocations": [
+            "guia turística"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "visita",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "参观；拜访；访问",
+          "examples": [
+            {
+              "ca": "La visita guiada dura una hora.",
+              "zh": "导览参观持续一小时。"
+            }
+          ],
+          "collocations": [
+            "visita guiada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "itinerari",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "路线；行程",
+          "examples": [
+            {
+              "ca": "Hem preparat un itinerari de cinc dies.",
+              "zh": "我们安排了五天的行程。"
+            }
+          ],
+          "collocations": [
+            "itinerari de viatge"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "excursió",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "短途旅行；远足",
+          "examples": [
+            {
+              "ca": "Diumenge farem una excursió a la muntanya.",
+              "zh": "星期天我们去山区远足。"
+            }
+          ],
+          "collocations": [
+            "fer una excursió"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "agradar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "喜欢；使……喜欢",
+          "examples": [
+            {
+              "ca": "M'agrada molt aquesta música.",
+              "zh": "我很喜欢这种音乐。"
+            }
+          ],
+          "collocations": [
+            "agradar a algú"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "estimar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "爱；珍惜；估计",
+          "examples": [
+            {
+              "ca": "Estimo molt la meva família.",
+              "zh": "我很爱我的家人。"
+            }
+          ],
+          "collocations": [
+            "estimar algú"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "estimat",
+        "gerund": "estimant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "riure",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "笑；发笑",
+          "examples": [
+            {
+              "ca": "Ens vam posar a riure.",
+              "zh": "我们笑了起来。"
+            }
+          ],
+          "collocations": [
+            "riure molt"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "rigut",
+        "gerund": "rient",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "plorar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "哭；流泪",
+          "examples": [
+            {
+              "ca": "La pel·lícula em va fer plorar.",
+              "zh": "这部电影让我哭了。"
+            }
+          ],
+          "collocations": [
+            "plorar d'alegria"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "plorat",
+        "gerund": "plorant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "celebrar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "庆祝；纪念",
+          "examples": [
+            {
+              "ca": "Celebrem el seu aniversari dissabte.",
+              "zh": "我们星期六庆祝他的/她的生日。"
+            }
+          ],
+          "collocations": [
+            "celebrar una festa"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "celebrat",
+        "gerund": "celebrant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "organitzar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "组织；安排",
+          "examples": [
+            {
+              "ca": "Estem organitzant un viatge.",
+              "zh": "我们正在安排一次旅行。"
+            }
+          ],
+          "collocations": [
+            "organitzar un esdeveniment"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "organitzat",
+        "gerund": "organitzant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "participar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "参加；参与",
+          "examples": [
+            {
+              "ca": "Vull participar en aquesta activitat.",
+              "zh": "我想参加这个活动。"
+            }
+          ],
+          "collocations": [
+            "participar en un projecte"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "participat",
+        "gerund": "participant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "assistir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "出席；参加；协助",
+          "examples": [
+            {
+              "ca": "Ahir vaig assistir a un concert.",
+              "zh": "昨天我参加了一场音乐会。"
+            }
+          ],
+          "collocations": [
+            "assistir a una reunió"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "assistit",
+        "gerund": "assistint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "aconseguir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "实现；获得；设法做到",
+          "examples": [
+            {
+              "ca": "Finalment he aconseguit trobar les entrades.",
+              "zh": "我终于设法找到了门票。"
+            }
+          ],
+          "collocations": [
+            "aconseguir un objectiu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "aconseguit",
+        "gerund": "aconseguint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "intentar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "尝试；努力",
+          "examples": [
+            {
+              "ca": "Ho tornaré a intentar demà.",
+              "zh": "我明天再试一次。"
+            }
+          ],
+          "collocations": [
+            "intentar fer"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "intentat",
+        "gerund": "intentant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "provar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "试；尝试；品尝",
+          "examples": [
+            {
+              "ca": "Vull provar aquest formatge.",
+              "zh": "我想尝尝这种奶酪。"
+            }
+          ],
+          "collocations": [
+            "provar-se una peça de roba"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "provat",
+        "gerund": "provant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "comprovar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "核实；检查；确认",
+          "examples": [
+            {
+              "ca": "Comprova l'horari abans de sortir.",
+              "zh": "出门前核实一下时间表。"
+            }
+          ],
+          "collocations": [
+            "comprovar una dada"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "comprovat",
+        "gerund": "comprovant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "confirmar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "确认；证实",
+          "examples": [
+            {
+              "ca": "Em pots confirmar la reserva?",
+              "zh": "你能帮我确认预订吗？"
+            }
+          ],
+          "collocations": [
+            "confirmar una cita"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "confirmat",
+        "gerund": "confirmant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "anul·lar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "取消；作废",
+          "examples": [
+            {
+              "ca": "Hem hagut d'anul·lar el viatge.",
+              "zh": "我们不得不取消旅行。"
+            }
+          ],
+          "collocations": [
+            "anul·lar una reserva"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "anul·lat",
+        "gerund": "anul·lant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "recomanar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "推荐；建议",
+          "examples": [
+            {
+              "ca": "Quin restaurant em recomanes?",
+              "zh": "你推荐我去哪家餐厅？"
+            }
+          ],
+          "collocations": [
+            "recomanar un llibre"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "recomanat",
+        "gerund": "recomanant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "suggerir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "建议；暗示",
+          "examples": [
+            {
+              "ca": "Et suggereixo que hi vagis d'hora.",
+              "zh": "我建议你早点去那里。"
+            }
+          ],
+          "collocations": [
+            "suggerir una idea"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "suggerit",
+        "gerund": "suggerint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "avisar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "通知；提醒；警告",
+          "examples": [
+            {
+              "ca": "Avisa'm quan arribis.",
+              "zh": "你到了告诉我。"
+            }
+          ],
+          "collocations": [
+            "avisar amb antelació"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "avisat",
+        "gerund": "avisant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "informar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "通知；告知；提供信息",
+          "examples": [
+            {
+              "ca": "T'informarem de qualsevol canvi.",
+              "zh": "如有任何变化，我们会通知你。"
+            }
+          ],
+          "collocations": [
+            "informar algú de"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "informat",
+        "gerund": "informant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "dependre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "取决于；依赖",
+          "examples": [
+            {
+              "ca": "Tot depèn del temps que faci.",
+              "zh": "一切取决于天气。"
+            }
+          ],
+          "collocations": [
+            "dependre de"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "depès",
+        "gerund": "depenent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "incloure",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "包括；包含",
+          "examples": [
+            {
+              "ca": "El preu inclou l'esmorzar.",
+              "zh": "价格包含早餐。"
+            }
+          ],
+          "collocations": [
+            "incloure en el preu"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "inclòs",
+        "gerund": "incloent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "pertànyer",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "属于",
+          "examples": [
+            {
+              "ca": "Aquest llibre pertany a la biblioteca.",
+              "zh": "这本书属于图书馆。"
+            }
+          ],
+          "collocations": [
+            "pertànyer a"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "pertangut",
+        "gerund": "pertanyent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "existir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "存在",
+          "examples": [
+            {
+              "ca": "Encara existeixen moltes llengües minoritzades.",
+              "zh": "仍然存在许多处于弱势地位的语言。"
+            }
+          ],
+          "collocations": [
+            "existir des de"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "existit",
+        "gerund": "existint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "conèixer",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "认识；了解；熟悉",
+          "examples": [
+            {
+              "ca": "Conec bé aquest barri.",
+              "zh": "我很熟悉这个街区。"
+            }
+          ],
+          "collocations": [
+            "conèixer una persona"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "conegut",
+        "gerund": "coneixent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "creure",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "相信；认为",
+          "examples": [
+            {
+              "ca": "Crec que tens raó.",
+              "zh": "我认为你是对的。"
+            }
+          ],
+          "collocations": [
+            "creure en"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "cregut",
+        "gerund": "creient",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "opinar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "发表意见；认为",
+          "examples": [
+            {
+              "ca": "Què opines d'aquesta proposta?",
+              "zh": "你对这个提议怎么看？"
+            }
+          ],
+          "collocations": [
+            "opinar sobre"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "opinat",
+        "gerund": "opinant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "discutir",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "讨论；争论",
+          "examples": [
+            {
+              "ca": "Hem discutit el tema durant una hora.",
+              "zh": "我们讨论这个话题讨论了一个小时。"
+            }
+          ],
+          "collocations": [
+            "discutir sobre"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "discutit",
+        "gerund": "discutint",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "debatre",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "辩论；讨论",
+          "examples": [
+            {
+              "ca": "El parlament debatrà la proposta.",
+              "zh": "议会将讨论这项提案。"
+            }
+          ],
+          "collocations": [
+            "debatre una qüestió"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "debatut",
+        "gerund": "debatent",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "aprovar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "批准；通过；考试及格",
+          "examples": [
+            {
+              "ca": "El parlament ha aprovat la llei.",
+              "zh": "议会通过了这项法律。"
+            }
+          ],
+          "collocations": [
+            "aprovar una llei"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "aprovat",
+        "gerund": "aprovant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "rebutjar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "拒绝；否决",
+          "examples": [
+            {
+              "ca": "La proposta ha estat rebutjada.",
+              "zh": "这项提案被否决了。"
+            }
+          ],
+          "collocations": [
+            "rebutjar una proposta"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "rebutjat",
+        "gerund": "rebutjant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "proposar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "提出；建议",
+          "examples": [
+            {
+              "ca": "Han proposat una nova data.",
+              "zh": "他们提出了一个新日期。"
+            }
+          ],
+          "collocations": [
+            "proposar una solució"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "proposat",
+        "gerund": "proposant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "negociar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "谈判；协商",
+          "examples": [
+            {
+              "ca": "Les dues parts continuen negociant.",
+              "zh": "双方仍在继续谈判。"
+            }
+          ],
+          "collocations": [
+            "negociar un acord"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "negociat",
+        "gerund": "negociant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "acord",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "协议；一致；同意",
+          "examples": [
+            {
+              "ca": "Han arribat a un acord.",
+              "zh": "他们达成了一项协议。"
+            }
+          ],
+          "collocations": [
+            "arribar a un acord"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "mesura",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "措施；尺寸；测量",
+          "examples": [
+            {
+              "ca": "El govern ha anunciat noves mesures.",
+              "zh": "政府宣布了新措施。"
+            }
+          ],
+          "collocations": [
+            "prendre mesures"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "proposta",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "提议；方案；建议",
+          "examples": [
+            {
+              "ca": "La proposta es votarà demà.",
+              "zh": "这项提案明天将进行表决。"
+            }
+          ],
+          "collocations": [
+            "presentar una proposta"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "pressupost",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "预算；报价",
+          "examples": [
+            {
+              "ca": "El projecte té un pressupost limitat.",
+              "zh": "这个项目预算有限。"
+            }
+          ],
+          "collocations": [
+            "pressupost anual"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "impost",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "税；税款",
+          "examples": [
+            {
+              "ca": "Els impostos han augmentat.",
+              "zh": "税收增加了。"
+            }
+          ],
+          "collocations": [
+            "pagar impostos"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "sou",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "工资；薪水",
+          "examples": [
+            {
+              "ca": "El sou es paga a final de mes.",
+              "zh": "工资在月底发放。"
+            }
+          ],
+          "collocations": [
+            "sou mensual"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "empresa",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "公司；企业",
+          "examples": [
+            {
+              "ca": "Treballa en una empresa internacional.",
+              "zh": "他/她在一家国际公司工作。"
+            }
+          ],
+          "collocations": [
+            "empresa privada"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "reunió",
+      "pos": "名词 · 阴性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "会议；聚会",
+          "examples": [
+            {
+              "ca": "La reunió començarà a les deu.",
+              "zh": "会议十点开始。"
+            }
+          ],
+          "collocations": [
+            "convocar una reunió"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "contracte",
+      "pos": "名词 · 阳性",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "合同；契约",
+          "examples": [
+            {
+              "ca": "He de signar el contracte demà.",
+              "zh": "我明天必须签合同。"
+            }
+          ],
+          "collocations": [
+            "contracte laboral"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "signar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "签署；签名",
+          "examples": [
+            {
+              "ca": "Signa aquí, si us plau.",
+              "zh": "请在这里签名。"
+            }
+          ],
+          "collocations": [
+            "signar un document"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "signat",
+        "gerund": "signant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "presentar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "提交；介绍；呈现",
+          "examples": [
+            {
+              "ca": "He de presentar els documents originals.",
+              "zh": "我必须提交原件。"
+            }
+          ],
+          "collocations": [
+            "presentar una sol·licitud"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "presentat",
+        "gerund": "presentant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "lliurar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "交付；提交；颁发",
+          "examples": [
+            {
+              "ca": "Cal lliurar el formulari abans de divendres.",
+              "zh": "必须在星期五前提交表格。"
+            }
+          ],
+          "collocations": [
+            "lliurar documents"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "lliurat",
+        "gerund": "lliurant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "renovar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "续期；更新；翻新",
+          "examples": [
+            {
+              "ca": "He de renovar el document d'identitat.",
+              "zh": "我得更新身份证件。"
+            }
+          ],
+          "collocations": [
+            "renovar un contracte"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "renovat",
+        "gerund": "renovant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "caducar",
+      "pos": "动词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "到期；失效",
+          "examples": [
+            {
+              "ca": "El passaport caduca l'any vinent.",
+              "zh": "护照明年到期。"
+            }
+          ],
+          "collocations": [
+            "data de caducitat"
+          ]
+        }
+      ],
+      "verb_info": {
+        "participle": "caducat",
+        "gerund": "caducant",
+        "auxiliary": "haver"
+      }
+    },
+    {
+      "lemma": "vigent",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "现行有效的；仍然生效的",
+          "examples": [
+            {
+              "ca": "La normativa vigent és aquesta.",
+              "zh": "现行规定就是这一项。"
+            }
+          ],
+          "collocations": [
+            "estar vigent"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "obligatori",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "强制的；必须的",
+          "examples": [
+            {
+              "ca": "L'ús del cinturó és obligatori.",
+              "zh": "必须系安全带。"
+            }
+          ],
+          "collocations": [
+            "document obligatori"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "voluntari",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "自愿的；志愿者",
+          "examples": [
+            {
+              "ca": "La participació és voluntària.",
+              "zh": "参与是自愿的。"
+            }
+          ],
+          "collocations": [
+            "feina voluntària"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "públic",
+      "pos": "形容词/名词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "公共的；公众；观众",
+          "examples": [
+            {
+              "ca": "És un servei públic.",
+              "zh": "这是一项公共服务。"
+            }
+          ],
+          "collocations": [
+            "transport públic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "privat",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "私人的；私营的",
+          "examples": [
+            {
+              "ca": "És una consulta privada.",
+              "zh": "这是一家私人诊所。"
+            }
+          ],
+          "collocations": [
+            "sector privat"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "oficial",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "官方的；正式的",
+          "examples": [
+            {
+              "ca": "Aquesta és la pàgina oficial.",
+              "zh": "这是官方网站。"
+            }
+          ],
+          "collocations": [
+            "llengua oficial"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "local",
+      "pos": "形容词/名词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "当地的；本地的；场所",
+          "examples": [
+            {
+              "ca": "Hem comprat productes locals.",
+              "zh": "我们买了本地产品。"
+            }
+          ],
+          "collocations": [
+            "producte local"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "internacional",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "国际的",
+          "examples": [
+            {
+              "ca": "És un festival internacional.",
+              "zh": "这是一个国际节日。"
+            }
+          ],
+          "collocations": [
+            "relacions internacionals"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "clar",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "清楚的；明亮的；浅色的",
+          "examples": [
+            {
+              "ca": "La instrucció no és gaire clara.",
+              "zh": "这个说明不太清楚。"
+            }
+          ],
+          "collocations": [
+            "tenir-ho clar",
+            "color clar"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "fosc",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "黑暗的；深色的；模糊的",
+          "examples": [
+            {
+              "ca": "A l'hivern es fa fosc aviat.",
+              "zh": "冬天天黑得早。"
+            }
+          ],
+          "collocations": [
+            "color fosc"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "exacte",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "准确的；精确的；完全正确的",
+          "examples": [
+            {
+              "ca": "Necessito l'adreça exacta.",
+              "zh": "我需要准确地址。"
+            }
+          ],
+          "collocations": [
+            "hora exacta"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "correcte",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "正确的；合适的；礼貌得体的",
+          "examples": [
+            {
+              "ca": "La resposta és correcta.",
+              "zh": "答案正确。"
+            }
+          ],
+          "collocations": [
+            "comportament correcte"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "recent",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "最近的；新近的",
+          "examples": [
+            {
+              "ca": "És una notícia recent.",
+              "zh": "这是一条最近的新闻。"
+            }
+          ],
+          "collocations": [
+            "canvi recent"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "antic",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "古老的；旧的；以前的",
+          "examples": [
+            {
+              "ca": "És un edifici antic.",
+              "zh": "这是一栋古老的建筑。"
+            }
+          ],
+          "collocations": [
+            "barri antic"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "modern",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "现代的；新式的",
+          "examples": [
+            {
+              "ca": "El museu té una arquitectura moderna.",
+              "zh": "博物馆采用现代建筑风格。"
+            }
+          ],
+          "collocations": [
+            "art modern"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "conegut",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "著名的；熟悉的；已知的",
+          "examples": [
+            {
+              "ca": "És un compositor molt conegut.",
+              "zh": "他是一位非常有名的作曲家。"
+            }
+          ],
+          "collocations": [
+            "fer-se conegut"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "desconegut",
+      "pos": "形容词/名词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "陌生的；未知的；陌生人",
+          "examples": [
+            {
+              "ca": "És una paraula desconeguda per a mi.",
+              "zh": "这是一个我不认识的词。"
+            }
+          ],
+          "collocations": [
+            "un lloc desconegut"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "habitual",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "常见的；惯常的",
+          "examples": [
+            {
+              "ca": "És una expressió habitual en català.",
+              "zh": "这是加泰罗尼亚语中常见的表达。"
+            }
+          ],
+          "collocations": [
+            "de manera habitual"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "freqüent",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "频繁的；常见的",
+          "examples": [
+            {
+              "ca": "És un problema força freqüent.",
+              "zh": "这是一个相当常见的问题。"
+            }
+          ],
+          "collocations": [
+            "visites freqüents"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "estrany",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "奇怪的；陌生的",
+          "examples": [
+            {
+              "ca": "He sentit un soroll estrany.",
+              "zh": "我听到一种奇怪的声音。"
+            }
+          ],
+          "collocations": [
+            "una sensació estranya"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "agradable",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "令人愉快的；舒适的",
+          "examples": [
+            {
+              "ca": "Ha estat una conversa molt agradable.",
+              "zh": "这是一次非常愉快的交谈。"
+            }
+          ],
+          "collocations": [
+            "ambient agradable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "desagradable",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "令人不快的；不舒服的",
+          "examples": [
+            {
+              "ca": "L'olor és una mica desagradable.",
+              "zh": "气味有点难闻。"
+            }
+          ],
+          "collocations": [
+            "situació desagradable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "amable",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "友善的；亲切的",
+          "examples": [
+            {
+              "ca": "La recepcionista ha estat molt amable.",
+              "zh": "前台接待员非常友善。"
+            }
+          ],
+          "collocations": [
+            "persona amable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "seriós",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "严肃的；认真的；严重的",
+          "examples": [
+            {
+              "ca": "És un tema seriós.",
+              "zh": "这是一个严肃的话题。"
+            }
+          ],
+          "collocations": [
+            "parlar seriosament"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "probable",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "很可能的",
+          "examples": [
+            {
+              "ca": "És probable que plogui demà.",
+              "zh": "明天很可能下雨。"
+            }
+          ],
+          "collocations": [
+            "molt probable"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "urgent",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "紧急的；急迫的",
+          "examples": [
+            {
+              "ca": "És un assumpte urgent.",
+              "zh": "这是一件紧急的事情。"
+            }
+          ],
+          "collocations": [
+            "cas urgent"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "suficient",
+      "pos": "形容词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "足够的；充分的",
+          "examples": [
+            {
+              "ca": "No tenim prou informació; no és suficient.",
+              "zh": "我们的信息还不够。"
+            }
+          ],
+          "collocations": [
+            "quantitat suficient"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "aproximadament",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "大约；差不多",
+          "examples": [
+            {
+              "ca": "El trajecte dura aproximadament una hora.",
+              "zh": "行程大约持续一小时。"
+            }
+          ],
+          "collocations": [
+            "aproximadament dos quilòmetres"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "exactament",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "准确地；正是；恰好",
+          "examples": [
+            {
+              "ca": "Què vols dir exactament?",
+              "zh": "你具体是什么意思？"
+            }
+          ],
+          "collocations": [
+            "exactament igual"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "especialment",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "尤其；特别",
+          "examples": [
+            {
+              "ca": "M'agrada especialment aquesta peça.",
+              "zh": "我尤其喜欢这首作品。"
+            }
+          ],
+          "collocations": [
+            "especialment important"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "finalment",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "最后；终于",
+          "examples": [
+            {
+              "ca": "Finalment hem trobat el restaurant.",
+              "zh": "我们终于找到那家餐厅了。"
+            }
+          ],
+          "collocations": [
+            "i finalment"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "probablement",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "很可能；大概",
+          "examples": [
+            {
+              "ca": "Probablement arribarem tard.",
+              "zh": "我们很可能会迟到。"
+            }
+          ],
+          "collocations": [
+            "molt probablement"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "normalment",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "通常；一般来说",
+          "examples": [
+            {
+              "ca": "Normalment treballo des de casa.",
+              "zh": "我通常在家办公。"
+            }
+          ],
+          "collocations": [
+            "normalment sí"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "actualment",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "目前；现今",
+          "examples": [
+            {
+              "ca": "Actualment viu a Barcelona.",
+              "zh": "他/她目前住在巴塞罗那。"
+            }
+          ],
+          "collocations": [
+            "actualment disponible"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "directament",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "直接地；径直",
+          "examples": [
+            {
+              "ca": "Pots anar directament a l'estació.",
+              "zh": "你可以直接去车站。"
+            }
+          ],
+          "collocations": [
+            "parlar directament"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "lentament",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "慢慢地；缓慢地",
+          "examples": [
+            {
+              "ca": "El tren avança lentament.",
+              "zh": "火车缓慢前进。"
+            }
+          ],
+          "collocations": [
+            "parlar lentament"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "ràpidament",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "迅速地；很快地",
+          "examples": [
+            {
+              "ca": "La notícia s'ha difós ràpidament.",
+              "zh": "消息迅速传播开来。"
+            }
+          ],
+          "collocations": [
+            "créixer ràpidament"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "almenys",
+      "pos": "副词",
+      "dialect": "Català central",
+      "meanings": [
+        {
+          "zh": "至少；起码",
+          "examples": [
+            {
+              "ca": "Necessitem almenys dues hores.",
+              "zh": "我们至少需要两个小时。"
+            }
+          ],
+          "collocations": [
+            "com a mínim"
+          ]
+        }
+      ]
     }
   ]
 }
